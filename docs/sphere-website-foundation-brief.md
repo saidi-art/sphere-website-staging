@@ -150,3 +150,30 @@ Work should not block on these; build to the default and flag where you did.
 Thank you for the work that got Sphere here — the copy voice, the privacy pages, the Wallet design and boards are all foundations this build stands on. The aim now is one site, in every visitor's language, showing the real product simply.
 
 — Muse, for Yacine
+
+---
+
+## Addendum — 17 Dec 2026: UI finalised, app 0.11.5 live through Play
+
+Yacine, 17 Dec: additional UI updates are now finalised; the new build **0.11.5 updated through Play successfully, all fixes and adjustments tested and running smoothly**. Source: Drive folder "Sphere UI final" (`1Z83VKGJ2weXsv8e1yjB8DSOZcbqV9t3n`) and "Sphere website brief: updates through 0.11.5" (16 Dec). Where this addendum and the brief above disagree, this addendum wins.
+
+### What changed
+
+- **Fresh assets unblocked.** Recordings/screenshots were waiting for the final UI to be coherent with the app; the UI is now finalised. Use real S24 screenshots of 0.11.5 for the live page and Play listing. The 12 app renders in Drive are design boards, fine for layout, not device screenshots — do not ship boards as product shots.
+- **Gift page spec updated (renders G1–G6 + HTML reference in Drive).** Heading "You have 30 days of Plus.", line "A gift from a Sphere user. Sphere moves what you read in one app into another, from a floating sphere.", Emerald card picture slightly tilted (no sender name, no "1 of 5" — page cannot know either), code large monospace with outline Copy button ("✓ Copied" 2s), brass Play button `https://play.google.com/store/apps/details?id=app.scrollrsi.sphere&referrer=code%3D<code>`, three steps (install, sign in with Google, redeem — code filled in, else "Have a code?"), small print "30 days of Plus. Nothing to pay, no card, no renewal. Sphere checks the code when you redeem it.", footer Privacy + "Already have Sphere? Open this link on your phone." Desktop two columns, card right, plus real per-page QR ("On a computer? Scan with your Android phone"). Missing code: "This link is missing its code." + Play button. Page never asks for anything, never checks code against Sphere Cloud; uppercase display, accept with/without dashes; noindex, no analytics recording code; dark default following system, light variant, mobile first.
+- **Package name known:** `app.scrollrsi.sphere`. Still owner-only: Play app-signing SHA-256 for `assetlinks.json` (Play Console › App integrity; exact JSON in app repo `docs/wallet-website.md`, side-loaded entry already filled). Serve as application/json, no redirect.
+- **Framing in any language shipped (0.11.5).** Framing language picker: capture's language (default), Sphere's language, phone's languages, then all 72 by own names with search. Website copy may now say capture in one language, message in another, any of 72. This closes the "framing-language pending" item.
+- **Wallet compact holder.** Stitched leather holder, 244dp wide, each card in its own pocket (40dp top + lip, 48dp strips, last card ~54% visible), pressed-in initial stamp (in-app only, never on cards/share image). Cards, five designs, share image and flow unchanged. Website Wallet case should match the compact holder boards (W1–W6), superseding the earlier fan/42dp peek description where they differ.
+- **Plans copy:** Free 30 framings/month; Plus 300 plus sorting and project briefs. **No prices on site until set in Play** (€3.99/€29.99 proposed, owner item); then "from €3.99 a month", Play shows local price. Earlier screenshot prices are superseded — do not publish them.
+- **Privacy additions:** match in-app line "Captures stay on your phone. Framing and sorting send a capture's text to Sphere Cloud. Cloud reading sends its image." Sphere Cloud on Google Cloud, Gemini via Vertex AI **in the EU**; sign-in with Google; Plus via Play billing, Sphere never sees card details; gifts section as §8; account deletion in app and from site, captures stay on phone in Download/Sphere. Two backup AI providers installed but switched off — **do not name them** on the site until owner switches one on (SandBase processing location still to confirm). Avoid absolute promises ("never stored") unless confirmed.
+- **Look tokens:** ground #101013 dark / #F9F6F0 light, cream ink #F3E7CB, day ink #191919, brass #C9A45C (gradient #F2D28A→#D4A955→#B88A3C), gold text #E0B865, sage #9BD6A7, plan green #0E3A2B. Type Sora headings, Inter text, JetBrains Mono codes. Sphere is the only saturated thing on a page.
+- **Product-page "what's new" (0.11.0–0.11.5):** Sphere in your language (72, RTL, picks up phone language), framing in any language, Wallet, plans, recording that waits for you (set scroll speed/position, press play when ready), drag to capture (drop sphere on bar), Day/Night desk (sphere takes a new colour each day).
+- **Launch checklist additions:** gift page on phone without Sphere, Copy, Play button carries code, install+sign-in shows code filled on Redeem, installed+assetlinks opens Redeem directly (Play deep-link tool), /g/hello missing-code page, noindex/no code in analytics, privacy gifts+Cloud sections, deletion reachable, dark/light 4.5:1, buttons ≥44px.
+
+### Flagged discrepancy — Yacine to confirm
+
+The 0.11.5 website brief's product table says "Five gift cards **a month**". Earlier confirmed Wallet rules (15 Dec) were five codes on first Wallet open, **no refill** (only quiet re-mint of a never-given expired card). Do not publish "a month" until Yacine confirms which is right; build copy to the no-refill rule meanwhile.
+
+### Still open (owner)
+
+Play signing SHA-256; Plus prices in Play; SandBase processing location before naming; self-gifting/abuse decision; Join destination; exact launch timing. Gifting live status: 0.11.5 is live through Play per Yacine — website team to confirm with app dev whether Wallet backend deploy (sphere-v2-ladder) has landed before promising live gifting in copy.
