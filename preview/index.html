@@ -385,7 +385,7 @@
   .menu-settings .menu-oval{width:42px;height:32px;background:radial-gradient(ellipse at 32% 24%,#ffffff,#e9e6df)}
   .menu-capture{inset-inline-end:84px;top:80px;width:92px;height:72px}
   .menu-capture .menu-oval{width:82px;height:62px;
-    background:radial-gradient(ellipse at 32% 24%,#e6dcff 0%,#b18cff 48%,#7c4dff 100%);color:#fff}
+    background:radial-gradient(ellipse at 32% 24%,#ffe9f2 0%,#f9b8d2 48%,#f28bb8 100%);color:#4a1030}
   .menu-rec{inset-inline-end:78px;top:158px;width:80px;height:62px}
   .menu-rec .menu-oval{width:70px;height:52px;
     background:radial-gradient(ellipse at 32% 24%,#dcffe9 0%,#8fe6b4 48%,#4fc98a 100%)}
@@ -441,15 +441,19 @@
   .set-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
   .set-head h3{font-family:"Inter","IBM Plex Sans Arabic",sans-serif;font-size:29px;font-weight:800;letter-spacing:-.02em}
   .set-sphere{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;margin-top:2px;
-    background:radial-gradient(circle at 34% 26%,#ffe3ae 0%,#f7b95c 48%,#e8890c 100%);
-    box-shadow:0 0 0 2.5px #12a5a0,0 6px 16px rgba(200,120,10,.4),inset 0 -4px 8px rgba(120,60,0,.3)}
-  .set-sphere::after{content:"Y";font-family:Georgia,"Times New Roman",serif;font-size:23px;line-height:1;color:#6b3a05}
+    background:radial-gradient(circle at 34% 28%,oklch(0.95 0.05 22) 0%,oklch(0.74 0.17 22) 40%,oklch(0.48 0.15 22) 100%);
+    box-shadow:0 6px 16px oklch(0.72 0.17 22 / .45),inset 0 -4px 8px rgba(0,0,0,.2)}
+  .set-sphere::after{content:"Y";font-family:Georgia,"Times New Roman",serif;font-size:23px;line-height:1;color:rgba(74,10,8,.78)}
+  .settings-phone.night .set-sphere{
+    background:radial-gradient(circle at 34% 26%,#7fc79a 0%,#1e7a4c 42%,#0c4d2c 100%);
+    box-shadow:0 0 0 2.5px #c9a24d,0 6px 16px rgba(201,162,77,.4),inset 0 -4px 8px rgba(0,0,0,.35)}
+  .settings-phone.night .set-sphere::after{color:#e8c877}
   .set-label{font-size:11px;font-weight:800;letter-spacing:.12em;color:#6d6046;margin-top:7px}
   html[lang="ar"] .set-label{letter-spacing:0}
   .theme-pills{display:flex;gap:8px}
   .theme-pills button{flex:1 1 0;min-width:0;min-height:42px;border-radius:999px;border:1.5px solid #d8c9a8;background:#fffdf7;
     color:#191919;font-weight:700;font-size:12.5px;display:flex;align-items:center;justify-content:center;gap:5px;padding:6px 2px;white-space:nowrap}
-  .theme-pills button[aria-pressed="true"]{background:#f6c177;border-color:#f6c177}
+  .theme-pills button[aria-pressed="true"]{background:#f7c3d0;border-color:#f7c3d0}
   .set-card{background:#fff;border:1px solid #eee0c2;border-radius:20px;padding:4px 15px}
   .set-row{display:flex;align-items:center;gap:11px;min-height:43px;padding-block:5px;width:100%;
     background:transparent;border:0;color:#191919;text-align:start;font-size:15px}
@@ -460,7 +464,8 @@
   .set-row .chev{color:#8a7a55;font-weight:800}
   .set-toggle{position:relative;width:50px;height:30px;flex:none;border-radius:999px;border:0;background:#d8d5cf;padding:0;transition:background .15s ease}
   .set-toggle::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .18s ease}
-  .set-toggle[aria-checked="true"]{background:#f5820b}
+  .set-toggle[aria-checked="true"]{background:#ee5a4c}
+  .settings-phone.night .set-toggle[aria-checked="true"]{background:#c9a24d}
   .set-toggle[aria-checked="true"]::after{transform:translateX(20px)}
   html[dir="rtl"] .set-toggle[aria-checked="true"]::after{transform:translateX(-20px)}
   .free-card{background:#0d3b2a;color:#f4ecd8;border-radius:22px;padding:17px}
@@ -469,18 +474,24 @@
   .free-top span{font-size:12.5px;color:#cdbf9d}
   .free-card .left-line{margin-top:7px;font-size:14.5px;color:#fff}
   .free-bar{height:6px;border-radius:3px;background:rgba(255,255,255,.22);margin-top:9px;overflow:hidden}
-  .free-bar i{display:block;height:100%;width:66%;border-radius:3px;background:#d9b45c}
+  .free-bar i{display:block;height:100%;width:40%;border-radius:3px;background:#d9b45c}
   .free-card .usage{margin-top:10px;font-size:13px;color:#e4d7b5}
   .free-card .all-open{margin-top:8px;font-size:13.5px}
   .free-card .plus-line{margin-top:11px;font-size:14px}
   .free-card .plus-line b{color:#fff}
-  .get-plus{width:100%;min-height:50px;border:0;border-radius:999px;margin-top:13px;background:#d9b45c;color:#241a02;
-    font-weight:800;font-size:16px}
-  .free-card .plus-noprice{margin-top:10px;text-align:center;font-size:12.5px;color:#cdbf9d}
-  .have-code{display:block;margin:7px auto 0;background:transparent;border:0;color:#e8c877;font-weight:800;font-size:14px;min-height:36px;padding:6px 12px}
-  .account-btns{display:flex;gap:10px;padding-block:11px}
-  .account-btns button{flex:1;min-height:44px;border-radius:999px;border:1.5px solid #d8c9a8;background:#fffdf7;color:#191919;
-    font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;gap:7px}
+  .free-actions{display:flex;align-items:center;gap:10px;margin-top:13px}
+  .get-plus{flex:1;min-height:48px;border:0;border-radius:999px;background:#d9b45c;color:#241a02;
+    font-weight:800;font-size:15.5px;padding:8px 10px}
+  .free-card .renew-line{margin-top:10px;font-size:12px;color:#cdbf9d}
+  .have-code{flex:none;background:transparent;border:0;color:#e8c877;font-weight:800;font-size:14px;min-height:44px;padding:6px 4px}
+  .set-row .row-val{color:#6d6046;font-size:14.5px;white-space:nowrap}
+  .settings-phone.night .set-row .row-val{color:#b8a888}
+  .account-btns .count-badge{background:#f7c3d0;color:#4a1030;border-radius:999px;min-width:22px;height:22px;
+    display:inline-grid;place-items:center;font-size:12.5px;font-weight:800;padding-inline:5px}
+  .settings-phone.night .account-btns .count-badge{background:#c9a24d;color:#241a02}
+  .account-btns{display:flex;gap:8px}
+  .account-btns button{flex:1;min-width:0;min-height:46px;border-radius:999px;border:1.5px solid #e6d9bd;background:#fffdf7;color:#191919;
+    font-weight:700;font-size:13.5px;display:flex;align-items:center;justify-content:center;gap:6px;padding:6px 4px;white-space:nowrap}
   .set-foot{font-size:12.5px;line-height:1.5;color:#6d6046;margin-top:4px}
   .set-links{display:flex;justify-content:space-between;gap:12px}
   .set-links a{color:#9a5b00;font-weight:700;font-size:13px;padding-block:6px}
@@ -578,7 +589,7 @@
   .wv section.wv-hero{border-top:0;padding:26px 0 72px}
   .wv .eyebrow{font:800 12.5px/20px var(--wsans);letter-spacing:.21em;text-transform:uppercase;color:var(--wink2);margin:0}
   html[lang="ar"] .wv .eyebrow{letter-spacing:0}
-  .wv h1,.wv h2{font-family:var(--wserif);font-weight:400;margin:0;letter-spacing:-.01em;max-width:none}
+  .wv h1,.wv h2{font-family:var(--wdisp);font-weight:700;margin:0;letter-spacing:-.01em;max-width:none}
   .wv h1{font-size:clamp(44px,7vw,76px);line-height:1.02}
   .wv h2{font-size:clamp(34px,4.6vw,52px);line-height:1.06}
   html[lang="ar"] .wv h1,html[lang="ar"] .wv h2{line-height:1.3}
@@ -603,25 +614,45 @@
   .wv-hero-text .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
   .wv-hero-text .row svg{width:20px;height:20px}
   html[dir="rtl"] .wv-hero-text .row svg{transform:scaleX(-1)}
-  @media (max-width:860px){.wv-hero-grid{grid-template-columns:1fr;gap:8px}.wv .wstage{margin-top:-84px;transition:margin-top .62s cubic-bezier(.34,1.32,.5,1)}.wstage-wrap.open .wstage{margin-top:16px}}
+  @media (max-width:860px){.wv-hero-grid{grid-template-columns:1fr;gap:8px}}
   .wstage-wrap{display:flex;flex-direction:column;align-items:center;gap:14px}
-  .wstage{position:relative;width:300px;height:562px;clip-path:inset(-80px -60px 0 -60px);
+  /* compact leather holder (W1-W6): 244dp wide in app, scaled up here;
+     each card in its own pocket, 48dp strips, last card ~54% visible */
+  .wstage{position:relative;width:320px;max-width:88vw;height:545px;clip-path:inset(-200px -60px 0 -60px);
     transform-origin:50% 0;cursor:pointer;-webkit-tap-highlight-color:transparent;flex:none}
-  @media (min-width:861px){.wstage{transform:scale(1.12);margin-bottom:68px}}
-  .wstage .slot{position:absolute;left:0;top:0;width:300px;height:375px;
+  @media (max-width:860px){.wv .wstage{margin-top:10px}
+    .wstage-wrap{transition:margin-top .62s cubic-bezier(.34,1.32,.5,1)}
+    .wstage-wrap.open{margin-top:150px}}
+  .wstage .slot{position:absolute;left:26px;top:0;width:268px;height:335px;
     transition:transform .62s cubic-bezier(.34,1.32,.5,1);will-change:transform;
-    border:0;padding:0;background:none;cursor:pointer;border-radius:26px}
-  .wstage .slot .card{box-shadow:0 14px 30px rgba(0,0,0,.28),0 2px 6px rgba(0,0,0,.12)}
-  .wcase{position:absolute;left:-10px;right:-10px;top:392px;height:170px;border-radius:28px 28px 32px 32px;z-index:10;
-    background:linear-gradient(180deg,#E7DCC4 0%,#DCCEB0 100%);
-    box-shadow:0 -10px 24px rgba(60,40,10,.16),inset 0 1px 0 rgba(255,255,255,.6);pointer-events:none}
-  .wv.night .wcase{background:linear-gradient(180deg,#0D3326 0%,#0A2A1F 100%);
-    box-shadow:0 -10px 24px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.08)}
-  .wcase i{position:absolute;inset:9px;border-radius:22px;border:1.5px dashed rgba(150,110,40,.6)}
-  .wv.night .wcase i{border-color:rgba(201,164,92,.75)}
-  .wcase b{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;
-    color:#7A5A22;font:700 14px/20px var(--wdisp);letter-spacing:.18em}
-  .wv.night .wcase b{color:#E9D9AE}
+    border:0;padding:0;background:none;cursor:pointer;border-radius:24px}
+  .wstage .slot .card{transform:scale(.893);transform-origin:0 0;
+    box-shadow:0 10px 24px rgba(0,0,0,.30),0 2px 6px rgba(0,0,0,.14)}
+  .wholder-back{position:absolute;left:0;right:0;top:128px;bottom:0;border-radius:30px;z-index:0;
+    background:linear-gradient(180deg,#6b4426 0%,#54331a 55%,#452812 100%);
+    box-shadow:0 22px 44px rgba(60,35,8,.32),inset 0 1px 0 rgba(255,235,200,.35),inset 0 -14px 28px rgba(0,0,0,.28)}
+  .wv.night .wholder-back{background:linear-gradient(180deg,#14402f 0%,#0d3326 55%,#092619 100%);
+    box-shadow:0 22px 44px rgba(0,0,0,.45),inset 0 1px 0 rgba(232,200,119,.30),inset 0 -14px 28px rgba(0,0,0,.35)}
+  .wpocket{position:absolute;left:0;right:0;height:64px;border-radius:0 0 26px 26px;pointer-events:none;
+    background:linear-gradient(180deg,#7a4e2a 0%,#5d3a1e 100%);
+    box-shadow:0 -6px 14px rgba(40,22,4,.30),inset 0 1px 0 rgba(255,235,200,.45)}
+  .wv.night .wpocket{background:linear-gradient(180deg,#1a4d38 0%,#0f3a29 100%);
+    box-shadow:0 -6px 14px rgba(0,0,0,.35),inset 0 1px 0 rgba(232,200,119,.35)}
+  .wpocket::after{content:"";position:absolute;left:12px;right:12px;top:9px;
+    border-top:1.5px dashed rgba(255,226,178,.65)}
+  .wv.night .wpocket::after{border-top-color:rgba(232,200,119,.6)}
+  .wholder-front{position:absolute;left:0;right:0;top:373px;bottom:0;border-radius:26px 26px 30px 30px;z-index:11;
+    background:linear-gradient(180deg,#7a4e2a 0%,#5d3a1e 45%,#4a2d15 100%);
+    box-shadow:0 -10px 24px rgba(40,22,4,.34),inset 0 1px 0 rgba(255,235,200,.5),inset 0 -16px 30px rgba(0,0,0,.26);
+    pointer-events:none;display:flex;align-items:center;justify-content:center}
+  .wv.night .wholder-front{background:linear-gradient(180deg,#1a4d38 0%,#0f3a29 45%,#0a2a1e 100%);
+    box-shadow:0 -10px 24px rgba(0,0,0,.45),inset 0 1px 0 rgba(232,200,119,.4),inset 0 -16px 30px rgba(0,0,0,.35)}
+  .wholder-front i{position:absolute;inset:10px;border-radius:20px;border:1.5px dashed rgba(255,226,178,.6)}
+  .wv.night .wholder-front i{border-color:rgba(232,200,119,.55)}
+  .wstamp{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+    font:400 27px/1 Georgia,"Times New Roman",serif;color:rgba(255,232,190,.34);
+    box-shadow:inset 0 2px 5px rgba(0,0,0,.45),inset 0 -1px 0 rgba(255,235,200,.30)}
+  .wv.night .wstamp{color:rgba(232,200,119,.36)}
   .whint{font-size:14px;color:var(--wink2);min-height:22px;text-align:center}
   .wv .card{position:relative}
   .wv .card .wc-code.given{text-decoration:line-through;text-decoration-thickness:1.5px;opacity:.75}
@@ -631,8 +662,8 @@
     animation:sealStamp .45s cubic-bezier(.34,1.4,.5,1) both}
   @keyframes sealStamp{from{opacity:0;transform:rotate(-14deg) scale(1.7)}to{opacity:1;transform:rotate(-6deg) scale(1)}}
   html[lang="ar"] .wv .seal{letter-spacing:0}
-  .wset{display:flex;gap:18px;overflow-x:auto;padding:8px 4px 24px;scroll-snap-type:x mandatory;margin-top:28px}
-  .wset figure{margin:0;flex:none;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+  .wset{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 18px;padding:8px 4px 24px;margin-top:28px}
+  .wset figure{margin:0;flex:none;display:flex;flex-direction:column;align-items:center;gap:12px}
   .wset figcaption{font:600 14px var(--wdisp);color:var(--wink2);letter-spacing:.06em}
   .mini-card{width:195px;height:244px;overflow:hidden;border-radius:17px}
   .mini-card>.card{transform:scale(.65);transform-origin:0 0}
@@ -710,49 +741,74 @@
   @media (max-width:420px){.ov.on .big{transform:scale(.92)}}
   .ov p{color:#F3E7CB;margin:28px 0 0;font-size:15px;text-align:center;padding:0 24px}
   .ov .wbtn{background:#F3E7CB;color:#121311}
-  /* friend page */
-  .g-main{max-width:620px;margin:0 auto;padding:8px 24px 72px;display:flex;flex-direction:column;gap:28px}
-  .proto-states{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-  .proto-states .ps-label{font-size:13px;font-weight:800;color:var(--wink2)}
-  .proto-states .seg{background:var(--wpanel);border-color:var(--wline);justify-content:flex-start}
-  .proto-states .seg button{color:var(--wink);font-size:13.5px;padding:8px 12px}
-  .proto-states .seg button[aria-pressed="true"]{background:var(--wbtn);color:var(--wbtnink)}
-  .gift{position:relative;overflow:hidden;border-radius:28px;padding:34px 28px 28px;
-    background:linear-gradient(180deg,#221B11 0%,#17130D 70%);color:#F6E9C8;
-    display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
-  .gift .rays{position:absolute;inset:0;pointer-events:none;width:100%;height:100%}
-  .jewel{width:104px;height:104px;border-radius:50%;position:relative;z-index:1;flex:none;
-    background:radial-gradient(ellipse at 32% 26%,#FFF6DA 0%,#E9C574 36%,#A97C33 76%,#6E4F1E 100%);
-    box-shadow:0 0 0 2px #F2D28A,0 14px 30px rgba(0,0,0,.3),inset 0 -6px 12px rgba(0,0,0,.25);
-    display:flex;align-items:center;justify-content:center;font:400 52px/1 Georgia,serif;color:#6E4F1E}
-  .gift .eyebrow{color:#CDB98A;position:relative}
-  .gift h1{font-size:clamp(34px,7vw,48px);line-height:1.08;position:relative;color:#F6E9C8}
-  html[lang="ar"] .gift h1{line-height:1.35}
-  .gift .lbl{font-size:13px;color:#CDB98A;letter-spacing:.08em;text-transform:uppercase;font-weight:700;position:relative;margin-top:6px}
-  html[lang="ar"] .gift .lbl{letter-spacing:0}
-  .codebox{position:relative;display:flex;align-items:center;gap:8px;border-radius:18px;padding:6px 6px 6px 18px;
-    background:rgba(224,184,101,.14);box-shadow:inset 0 0 0 1.5px #E0B865;direction:ltr;max-width:100%}
-  .codebox code{font:700 clamp(18px,5vw,26px)/1 var(--wmono);letter-spacing:.06em;color:#F6E9C8;white-space:nowrap}
-  .codebox button{min-height:44px;padding:0 16px;border-radius:14px;border:0;background:#E9C97A;color:#17130D;
-    font:600 15px var(--wdisp);cursor:pointer;display:flex;gap:6px;align-items:center}
-  .codebox button svg{width:18px;height:18px}
-  .ctas{display:flex;flex-direction:column;gap:12px}
-  .ctas .wbtn{width:100%}
-  .callout{border-radius:16px;padding:16px 18px;background:var(--wsoft);display:flex;gap:12px;font-size:16px}
+  /* friend page /g/<code> (G1-G6): standalone, theme follows the
+     visitor's system with dark as the default */
+  #friendView{--wbg:#0E1210;--wbg2:#0A0D0C;--wink:#F3E7CB;--wink2:#B9AE93;--wline:rgba(243,231,203,.16);
+    --wpanel:#151B18;--wem:#2FB07C;--wbrass:#E0B865;--wbtn:#E9C97A;--wbtnink:#121311;--wsoft:rgba(224,184,101,.10)}
+  @media (prefers-color-scheme:light){
+    #friendView{--wbg:#F9F6F0;--wbg2:#F1EBDF;--wink:#191919;--wink2:#4A4640;--wline:rgba(25,25,25,.14);
+      --wpanel:#FFFDF8;--wem:#0F6442;--wbrass:#B88A3E;--wbtn:#191919;--wbtnink:#FFFDF8;--wsoft:rgba(15,100,66,.08)}
+  }
+  #friendView.force-dark{--wbg:#0E1210;--wbg2:#0A0D0C;--wink:#F3E7CB;--wink2:#B9AE93;--wline:rgba(243,231,203,.16);
+    --wpanel:#151B18;--wem:#2FB07C;--wbrass:#E0B865;--wbtn:#E9C97A;--wbtnink:#121311;--wsoft:rgba(224,184,101,.10)}
+  #friendView.force-light{--wbg:#F9F6F0;--wbg2:#F1EBDF;--wink:#191919;--wink2:#4A4640;--wline:rgba(25,25,25,.14);
+    --wpanel:#FFFDF8;--wem:#0F6442;--wbrass:#B88A3E;--wbtn:#191919;--wbtnink:#FFFDF8;--wsoft:rgba(15,100,66,.08)}
+  .g-wrap{max-width:980px;margin:0 auto;padding:26px 24px 72px}
+  .g-mark{display:flex;align-items:center;gap:9px;font-family:var(--wdisp);font-weight:800;font-size:19px}
+  .g-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:56px;align-items:start;margin-top:44px}
+  .g-col{display:flex;flex-direction:column;gap:24px;min-width:0}
+  .g-col h1{font-size:clamp(36px,5.4vw,54px);line-height:1.08}
+  html[lang="ar"] .g-col h1{line-height:1.35}
+  .g-card-col{display:flex;flex-direction:column;align-items:center;gap:26px;padding-top:8px}
+  .g-card{width:240px;height:300px;transform:rotate(-3.5deg)}
+  .g-card>.card{transform:scale(.8);transform-origin:0 0;box-shadow:0 22px 44px rgba(0,0,0,.35)}
+  html[dir="rtl"] .g-card>.card{transform-origin:100% 0}
+  .g-qr{display:none;flex-direction:column;align-items:center;gap:10px;text-align:center;
+    font-size:13.5px;color:var(--wink2);max-width:190px}
+  .g-qr .qr-box{width:148px;height:148px;background:#fff;border-radius:16px;padding:10px;
+    display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.22)}
+  .g-qr .qr-box img,.g-qr .qr-box canvas{width:128px!important;height:128px!important}
+  @media (min-width:861px){.g-qr{display:flex}}
+  @media (max-width:860px){
+    .g-grid{grid-template-columns:1fr;gap:26px;margin-top:30px}
+    .g-col{display:contents}
+    .g-col>*{order:3}
+    .g-col>.g-title-block{order:1}
+    .g-card-col{order:2;padding-top:0}
+    .g-card{width:204px;height:255px;transform:rotate(-4deg)}
+    .g-card>.card{transform:scale(.68)}
+  }
+  .g-code-label{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--wink2)}
+  html[lang="ar"] .g-code-label{letter-spacing:0}
+  .codebox{display:flex;align-items:center;gap:12px;flex-wrap:wrap;direction:ltr}
+  .codebox code{font:700 clamp(20px,5vw,27px)/1.2 var(--wmono);letter-spacing:.06em;color:var(--wink);white-space:nowrap}
+  .codebox button{min-height:46px;padding:0 20px;border-radius:999px;background:transparent;color:var(--wink);
+    border:1.5px solid var(--wink2);font:600 15px var(--wdisp);cursor:pointer;display:flex;gap:7px;align-items:center}
+  .codebox button svg{width:17px;height:17px}
+  .ctas{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+  .ctas .wbtn{background:linear-gradient(180deg,#E9C97A,#C9A24D);color:#241a02;min-height:56px;padding:0 30px}
+  .callout{border-radius:16px;padding:16px 18px;background:var(--wsoft);display:flex;gap:12px;font-size:16.5px;font-weight:600}
   .callout svg{flex:none;width:22px;height:22px;margin-top:2px;color:var(--wem)}
-  .wv.night .callout svg{color:var(--wbrass)}
   .gsteps{margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
   .gsteps li{list-style:none;display:flex;gap:14px;align-items:center;padding:12px 0;
     border-top:1px solid var(--wline);font-size:17px}
   .gsteps li:first-child{border-top:0}
   .gsteps .n{width:32px;height:32px;flex:none;border-radius:50%;background:var(--wsoft);color:var(--wem);
     display:flex;align-items:center;justify-content:center;font:700 14px var(--wdisp)}
-  .wv.night .gsteps .n{color:var(--wbrass)}
   .fine{margin:0;padding:0;font-size:14.5px;color:var(--wink2)}
   .fine li{list-style:none;padding:4px 0}
   .wv .hidden{display:none!important}
-  .g-more{align-self:flex-start;border:0;background:transparent;padding:8px 0;min-height:44px;
-    color:var(--wink);font-weight:700;font-size:16px;text-decoration:underline;text-underline-offset:3px}
+  .g-foot{border-top:1px solid var(--wline);padding-top:18px;font-size:15.5px;color:var(--wink2)}
+  .g-foot a{color:var(--wink);font-weight:700}
+  .proto-panel{margin-top:56px;border:1.5px dashed var(--wline);border-radius:16px;padding:14px 18px}
+  .proto-panel summary{cursor:pointer;font-weight:800;font-size:13.5px;color:var(--wink2);min-height:32px}
+  .proto-panel .pp-body{display:flex;flex-direction:column;gap:14px;margin-top:12px;align-items:flex-start}
+  .proto-panel .seg{background:var(--wpanel);border-color:var(--wline);justify-content:flex-start}
+  .proto-panel .seg button{color:var(--wink);font-size:13.5px;padding:8px 12px}
+  .proto-panel .seg button[aria-pressed="true"]{background:var(--wbtn);color:var(--wbtnink)}
+  .proto-panel .pp-links{display:flex;gap:18px;flex-wrap:wrap}
+  .proto-panel .pp-links button{border:0;background:transparent;color:var(--wink);font-weight:700;
+    font-size:14.5px;min-height:44px;padding:6px 2px;text-decoration:underline;text-underline-offset:3px}
   .proto-link-note{font-size:14px;color:var(--wink2);min-height:1.4em}
   .dev-note{margin-top:22px;border-top:1px dashed var(--line);padding-top:16px;font-size:13.5px;color:var(--muted);max-width:70em}
   .dev-note b{color:var(--ink)}
@@ -775,7 +831,7 @@
 </head>
 <body>
 
-<header>
+<header id="siteHeader">
   <div class="wrap bar">
     <a class="brand" href="#top" data-goto="home"><span class="orb" aria-hidden="true"></span>Sphere</a>
     <nav>
@@ -1033,7 +1089,7 @@
   <section class="alt" id="framing">
     <div class="wrap">
       <h2 data-i18n="s4h">Draft a message from your capture.</h2>
-      <p class="lead" data-i18n="s4p">Framing writes the message that goes with your capture, in any of 72 languages. You edit it. Nothing is sent until you accept.</p>
+      <p class="lead" data-i18n="s4p">Framing writes the message that goes with your capture, in any of 72 languages. You edit it. Nothing is copied until you accept.</p>
       <div class="grid2" style="align-items:start">
         <div class="capture-card">
           <span class="cap-tag" data-i18n="captureLabel">Your capture</span>
@@ -1131,44 +1187,36 @@
               <div class="statusbar" dir="ltr"><span>09:41</span><span>5G ▂▄▆</span></div>
               <div class="set-body">
                 <div class="set-head"><h3 data-i18n="settingsTitle">Settings</h3><span class="set-sphere" aria-hidden="true"></span></div>
-                <p class="set-label" data-i18n="themeLabel">THEME</p>
                 <div class="theme-pills" role="group" aria-label="Theme">
                   <button type="button" data-set-theme="day" aria-pressed="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M19.5 4.5l-1.4 1.4M5.9 18.1l-1.4 1.4"/></svg><span data-i18n="dayLabel">Day</span></button>
                   <button type="button" data-set-theme="night" aria-pressed="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l3 7H6z"/><path d="M12 10v8"/><path d="M8 21h8"/></svg><span data-i18n="nightLabel">Night desk</span></button>
                   <button type="button" data-set-theme="phone" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><line x1="10.5" y1="18.5" x2="13.5" y2="18.5"/></svg><span data-i18n="phoneLabel">Phone</span></button>
                 </div>
-                <p class="set-label" data-i18n="prefsLabel">PREFERENCES</p>
                 <div class="set-card">
                   <div class="set-row"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg><span class="row-main" data-i18n="scrollSound">Scroll sound</span><button type="button" class="set-toggle" role="switch" aria-checked="true" data-set-toggle="scrollSound"></button></div>
                   <div class="set-row"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg><span class="row-main" data-i18n="screenText">Screen text</span><button type="button" class="set-toggle" role="switch" aria-checked="true" data-set-toggle="screenText"></button></div>
                 </div>
-                <p class="set-label" data-i18n="sphereCloudLabel">SPHERE CLOUD</p>
                 <div class="set-card">
-                  <div class="set-row"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h10"/><path d="M4 17h13"/></svg><span class="row-main"><span data-i18n="framingLabel">Framing</span><small data-i18n="framingLang">In any of 72 languages</small></span><button type="button" class="set-toggle" role="switch" aria-checked="true" data-set-toggle="framingLabel"></button></div>
+                  <div class="set-row"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h10"/><path d="M4 17h13"/></svg><span class="row-main"><span data-i18n="framingLabel">Framing</span><small data-i18n="framingSub">Sends text to Sphere Cloud</small></span><button type="button" class="set-toggle" role="switch" aria-checked="true" data-set-toggle="framingLabel"></button></div>
                   <div class="set-row"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M6 18a4.5 4.5 0 1 1 .6-8.96A6 6 0 0 1 18.3 11 3.8 3.8 0 0 1 17.5 18z"/></svg><span class="row-main" data-i18n="cloudReading">Cloud reading</span><button type="button" class="set-toggle" role="switch" aria-checked="true" data-set-toggle="cloudReading"></button></div>
-                  <button type="button" class="set-row" id="setLanguages"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a13.5 13.5 0 0 1 0 18"/><path d="M12 3a13.5 13.5 0 0 0 0 18"/></svg><span class="row-main" data-i18n="languagesLabel">Languages</span><span class="chev" aria-hidden="true">›</span></button>
+                  <button type="button" class="set-row" id="setLanguages"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a13.5 13.5 0 0 1 0 18"/><path d="M12 3a13.5 13.5 0 0 0 0 18"/></svg><span class="row-main" data-i18n="languagesLabel">Languages</span><span class="row-val"><span id="setLangValue">English</span> <span class="chev" aria-hidden="true">›</span></span></button>
                 </div>
                 <div class="free-card">
-                  <div class="free-top"><b data-i18n="freeLabel">Free</b><span data-i18n="resetsLabel">resets 1 Jan</span></div>
-                  <p class="left-line" data-i18n="framingsLeft">30 framings a month</p>
+                  <div class="free-top"><b data-i18n="freeLabel">Free</b><span><span data-i18n="framingsLeft">framings left</span> <span aria-hidden="true">›</span></span></div>
                   <div class="free-bar" aria-hidden="true"><i></i></div>
-                  <p class="usage" data-i18n="usageLine">Sorting 466 of 1000 · Cloud reading 17 of 300</p>
-                  <p class="all-open" data-i18n="allOpen">All features open while plans are being set up.</p>
-                  <p class="plus-line"><b>Plus</b> · <span data-i18n="plusLine">300 framings a month, sorting and project briefs.</span></p>
-                  <button type="button" class="get-plus" data-join-scroll data-i18n="getPlus">Get Plus</button>
-                  <p class="plus-noprice" data-i18n="plusNoPrice">See Google Play for Plus.</p>
-                  <button type="button" class="have-code" data-join-scroll data-i18n="haveCode">Have a code?</button>
-                </div>
-                <p class="set-label" data-i18n="accountLabel">ACCOUNT</p>
-                <div class="set-card">
-                  <div class="set-row"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span class="row-main" dir="ltr">name@example.com</span></div>
-                  <div class="account-btns">
-                    <button type="button" id="setOrganise"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8A2 2 0 0 1 21 9.5V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span data-i18n="organiseLabel">Organise</span></button>
-                    <button type="button" id="setManage"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span data-i18n="manageLabel">Manage</span></button>
+                  <div class="free-actions">
+                    <button type="button" class="get-plus" data-join-scroll data-i18n="getPlus">Get Plus</button>
+                    <button type="button" class="have-code" data-join-scroll data-i18n="haveCode">Have a code?</button>
                   </div>
+                  <p class="renew-line" data-i18n="renewLine">Renews automatically. Cancel anytime in Google Play.</p>
                 </div>
-                <p class="set-foot" data-i18n="settingsFoot">Captures stay on your phone. Framing and sorting send a capture’s text to Sphere Cloud. Cloud reading sends a capture’s image.</p>
-                <div class="set-links"><a href="#cloud" data-i18n="privacy">Privacy</a><a href="#cloud" data-i18n="deletion">Deletion</a></div>
+                <div class="account-btns">
+                  <button type="button" id="setWallet"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/><path d="M6 6l9-2.5 2 2.5"/></svg><span data-i18n="nav_wallet">Wallet</span><span class="count-badge" aria-hidden="true">5</span></button>
+                  <button type="button" id="setOrganise"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8A2 2 0 0 1 21 9.5V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span data-i18n="organiseLabel">Organise</span></button>
+                  <button type="button" id="setManage"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><span data-i18n="accountLabel">Account</span></button>
+                </div>
+                <p class="set-foot"><span data-i18n="settingsFoot">Captures stay on your phone. Framing and sorting send a capture’s text to Sphere Cloud. Cloud reading sends its image.</span> <span data-i18n="signedInAs">Signed in as</span> <span dir="ltr">name@example.com</span>.</p>
+                <div class="set-links"><a href="#cloud" data-i18n="privacyPolicy">Privacy policy</a><a href="#cloud" data-i18n="deleteAccount">Delete account</a></div>
               </div>
             </div>
           </div>
@@ -1217,7 +1265,12 @@
         </div>
         <div class="wstage-wrap">
           <div class="wstage" id="wstage" role="button" tabindex="0" aria-expanded="false">
-            <div class="wcase" aria-hidden="true"><i></i><b data-i18n="w_case">SPHERE WALLET</b></div>
+            <div class="wholder-back" aria-hidden="true"></div>
+            <div class="wpocket" style="top:40px;z-index:2" aria-hidden="true"></div>
+            <div class="wpocket" style="top:88px;z-index:4" aria-hidden="true"></div>
+            <div class="wpocket" style="top:136px;z-index:6" aria-hidden="true"></div>
+            <div class="wpocket" style="top:184px;z-index:8" aria-hidden="true"></div>
+            <div class="wholder-front" aria-hidden="true"><i></i><span class="wstamp">Y</span></div>
           </div>
           <div class="whint" id="whint" aria-live="polite"></div>
         </div>
@@ -1249,7 +1302,7 @@
           <div class="num">3</div><h3 data-i18n="give_3_t">Share it</h3><p class="muted" style="margin:0" data-i18n="give_3_b">Send it as an image to any chat. “Add my name” is drawn into the image only — never saved or sent.</p>
         </div>
       </div>
-      <p class="note"><span data-wicon="link" style="display:flex"></span><span data-i18n="give_note">The shared image is 1080 × 1350 with square corners. The code and link are printed on the card, and the share carries the link on its own, with no caption.</span></p>
+      <p class="note"><span data-wicon="link" style="display:flex"></span><span data-i18n="give_note">The code and link are printed on the card, and the share carries the link on its own, with no caption.</span></p>
     </div></section>
 
     <section><div class="wrap">
@@ -1305,78 +1358,86 @@
     </div></section>
   </main>
 
-  <!-- FRIEND · /g/<code> -->
+  <!-- FRIEND · /g/<code> : standalone page, Sphere mark only -->
   <main class="wv" id="friendView" hidden>
-    <div class="wrap">
-      <div class="fallback-note" data-fallback-note role="status" aria-live="polite" style="margin:18px 0">
+    <div class="g-wrap">
+      <div class="fallback-note" data-fallback-note role="status" aria-live="polite" style="margin:0 0 18px">
         <p><b data-fallback-title></b><span data-fallback-body></span></p>
         <button type="button" data-fallback-close aria-label="Close">✕</button>
       </div>
-      
-      <div class="wv-topbar" style="margin-top:26px">
-        <button type="button" class="wv-back" data-goto="wallet"><span class="bk-arrow" aria-hidden="true">←</span><span data-i18n="backWallet">Back to the Wallet</span></button>
-        <div class="seg" role="group" aria-label="Day / Night desk">
-          <button type="button" data-wallet-theme="day" aria-pressed="true" data-i18n="dayLabel">Day</button>
-          <button type="button" data-wallet-theme="night" aria-pressed="false" data-i18n="nightLabel">Night desk</button>
+      <div class="g-mark"><span class="orb" aria-hidden="true"></span>Sphere</div>
+
+      <div id="okView" class="g-grid">
+        <div class="g-col">
+          <div class="g-title-block">
+            <div class="eyebrow" data-i18n="g_eyebrow">A gift for you</div>
+            <h1 style="margin-top:10px" data-i18n="g_title">You have 30 days of Plus.</h1>
+          </div>
+          <p class="lead" style="margin:0;font-size:18px" data-i18n="g_lead">A gift from a Sphere user. Sphere moves what you read in one app into another, from a floating sphere.</p>
+          <div>
+            <div class="g-code-label" data-i18n="g_code_label">Your code</div>
+            <div class="codebox" dir="ltr" style="margin-top:8px"><code id="friendCode">SPHR-7K2-Q9M</code><button type="button" id="copyCode"><span data-wicon="copy" style="display:flex"></span><span id="copyTx" data-i18n="g_copy">Copy</span></button></div>
+          </div>
+          <div class="ctas" id="ctas">
+            <a class="wbtn" id="playBtn" href="https://play.google.com/store/apps/details?id=app.scrollrsi.sphere&amp;referrer=gift%3DSPHR-7K2-Q9M" target="_blank" rel="noopener"><span data-wicon="download" style="display:flex"></span><span data-i18n="g_play">Get Sphere on Google Play</span></a>
+          </div>
+          <div class="callout hidden" id="notAndroid"><span data-wicon="phone" style="display:flex"></span><span data-i18n="g_not_android">Sphere is an Android app. Open this page on your Android phone. Your code works there.</span></div>
+          <div class="callout hidden" id="soonBox"><span data-wicon="info" style="display:flex"></span><span data-i18n="g_soon">Sphere is not on Google Play yet. Keep this code.</span></div>
+          <div>
+            <h3 style="margin-bottom:10px" data-i18n="g_steps_title">How to redeem</h3>
+            <ol class="gsteps">
+              <li><span class="n">1</span><span data-i18n="g_step_1">Get Sphere from Google Play.</span></li>
+              <li><span class="n">2</span><span data-i18n="g_step_2">Open Sphere and sign in.</span></li>
+              <li><span class="n">3</span><span data-i18n="g_step_3">Tap Redeem. The code is already filled in.</span></li>
+            </ol>
+            <p class="muted" style="font-size:15px;margin:10px 0 0" data-i18n="g_byhand">No Redeem button? In Sphere, open Settings. Under your plan, tap Have a code? and type the code.</p>
+          </div>
+          <ul class="fine">
+            <li data-i18n="g_fine_1">30 days of Plus. Nothing to pay, no card, no renewal. Sphere checks the code when you redeem it.</li>
+            <li data-i18n="g_fine_2">Gift cards are for accounts without Plus. Each account can use one gift card.</li>
+            <li data-i18n="g_fine_3">This code is from Sphere. It is not a Google Play code.</li>
+          </ul>
+          <p class="g-foot"><span data-i18n="g_already">Already have Sphere?</span> <a id="openAppBtn" href="intent://sphere.kubeai.info/g/SPHR-7K2-Q9M#Intent;scheme=https;package=app.scrollrsi.sphere;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dapp.scrollrsi.sphere%26referrer%3Dgift%253DSPHR-7K2-Q9M;end" data-i18n="g_open_link">Open this link on your phone.</a></p>
+        </div>
+        <div class="g-card-col">
+          <div class="g-card" id="giftCard" aria-hidden="true"></div>
+          <div class="g-qr">
+            <div class="qr-box" id="giftQr" aria-hidden="true"></div>
+            <span data-i18n="g_qr">Scan to open this page on your phone.</span>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="g-main">
-      <div class="proto-states">
-        <span class="ps-label" data-i18n="protoStates">Prototype states — try each one</span>
-        <div class="seg" role="group" aria-label="Prototype states">
-          <button type="button" data-friend-state="android" aria-pressed="false" data-i18n="stAndroid">Android</button>
-          <button type="button" data-friend-state="notAndroid" aria-pressed="false" data-i18n="stNotAndroid">Not Android</button>
-          <button type="button" data-friend-state="soon" aria-pressed="true" data-i18n="stPlaySoon">Play not live</button>
-          <button type="button" data-friend-state="broken" aria-pressed="false" data-i18n="stBroken">Broken link</button>
-        </div>
-      </div>
 
-      <div id="okView" style="display:flex;flex-direction:column;gap:28px">
-        <div class="gift">
-          <svg class="rays" id="rays" aria-hidden="true" viewBox="0 0 400 420" preserveAspectRatio="xMidYMin slice"></svg>
-          <div class="jewel" aria-hidden="true">+</div>
-          <div class="eyebrow" data-i18n="g_eyebrow">A gift for you</div>
-          <h1 data-i18n="g_title">You have 30 days of Plus.</h1>
-          <div class="lbl" data-i18n="g_code_label">Your code</div>
-          <div class="codebox" dir="ltr"><code id="friendCode">SPHR-7K2-Q9M</code><button type="button" id="copyCode"><span data-wicon="copy" style="display:flex"></span><span id="copyTx" data-i18n="g_copy">Copy</span></button></div>
-        </div>
-        <p class="lead" style="margin:0;font-size:18px" data-i18n="g_lead">A gift from a Sphere user. Sphere moves what you read in one app into another, from a floating sphere.</p>
-
-        <div class="ctas" id="ctas">
-          <a class="wbtn" id="playBtn" href="https://play.google.com/store/apps/details?id=app.scrollrsi.sphere&amp;referrer=gift%3DSPHR-7K2-Q9M" target="_blank" rel="noopener"><span data-wicon="download" style="display:flex"></span><span data-i18n="g_play">Get Sphere on Google Play</span></a>
-          <a class="wbtn ghost" id="openAppBtn" href="intent://sphere.kubeai.info/g/SPHR-7K2-Q9M#Intent;scheme=https;package=app.scrollrsi.sphere;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dapp.scrollrsi.sphere%26referrer%3Dgift%253DSPHR-7K2-Q9M;end"><span data-wicon="open" style="display:flex"></span><span data-i18n="g_open">I already have Sphere</span></a>
-        </div>
-        <div class="callout hidden" id="notAndroid"><span data-wicon="phone" style="display:flex"></span><span data-i18n="g_not_android">Sphere is an Android app. Open this page on your Android phone. Your code works there.</span></div>
-        <div class="callout hidden" id="soonBox"><span data-wicon="info" style="display:flex"></span><span data-i18n="g_soon">Sphere is not on Google Play yet. Keep this code. It works for 12 months.</span></div>
-
-        <div>
-          <h3 style="margin-bottom:10px" data-i18n="g_steps_title">How to redeem</h3>
-          <ol class="gsteps">
-            <li><span class="n">1</span><span data-i18n="g_step_1">Get Sphere from Google Play.</span></li>
-            <li><span class="n">2</span><span data-i18n="g_step_2">Open Sphere and sign in.</span></li>
-            <li><span class="n">3</span><span data-i18n="g_step_3">Tap Redeem. The code is already filled in.</span></li>
-          </ol>
-          <p class="muted" style="font-size:15px;margin:10px 0 0" data-i18n="g_byhand">No Redeem button? In Sphere, open Settings. Under your plan, tap Have a code? and type the code.</p>
-        </div>
-        <ul class="fine">
-          <li data-i18n="g_fine_1">30 days of Plus. Nothing to pay, no card, no renewal. Sphere checks the code when you redeem it.</li>
-          <li data-i18n="g_fine_2">Gift cards are for accounts without Plus. Each account can use one gift card.</li>
-          <li data-i18n="g_fine_3">This code is from Sphere. It is not a Google Play code.</li>
-        </ul>
-        <button type="button" class="g-more" data-goto="wallet" data-i18n="g_more">About the Wallet</button>
-      </div>
-
-      <div id="badView" class="hidden whave" style="flex-direction:column;gap:14px">
-        <div class="jewel" aria-hidden="true" style="width:72px;height:72px;font-size:36px">+</div>
-        <h1 style="font-size:clamp(34px,7vw,48px)" data-i18n="g_bad_title">This link is missing its code.</h1>
+      <div id="badView" class="hidden" style="flex-direction:column;gap:16px;margin-top:44px;max-width:560px">
+        <h1 style="font-size:clamp(34px,5vw,48px)" data-i18n="g_bad_title">This link is missing its code.</h1>
         <p class="muted" style="margin:0" data-i18n="g_bad_body">Check the link on the card, or type the code below.</p>
-        <form id="friendCodeForm" novalidate>
-          <input id="friendCodeIn" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="SPHR-7K2-Q9M" dir="ltr">
+        <form id="friendCodeForm" novalidate style="display:flex;gap:10px;flex-wrap:wrap">
+          <input id="friendCodeIn" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="SPHR-7K2-Q9M" dir="ltr" style="flex:1 1 240px;min-height:54px;border-radius:16px;border:1.5px solid var(--wline);background:var(--wpanel);color:var(--wink);padding:0 18px;font:700 19px var(--wmono);letter-spacing:.08em;text-transform:uppercase;text-align:left">
           <button class="wbtn" type="submit" data-i18n="have_go">Continue</button>
         </form>
         <div class="werr" id="friendCodeErr" role="alert"></div>
       </div>
+
+      <details class="proto-panel">
+        <summary data-i18n="protoStates">Prototype states — not for production</summary>
+        <div class="pp-body">
+          <div class="seg" role="group" aria-label="Prototype states">
+            <button type="button" data-friend-state="android" aria-pressed="false" data-i18n="stAndroid">Android</button>
+            <button type="button" data-friend-state="notAndroid" aria-pressed="false" data-i18n="stNotAndroid">Not Android</button>
+            <button type="button" data-friend-state="soon" aria-pressed="true" data-i18n="stPlaySoon">Play not live</button>
+            <button type="button" data-friend-state="broken" aria-pressed="false" data-i18n="stBroken">Broken link</button>
+          </div>
+          <div class="seg" role="group" aria-label="Day / Night desk">
+            <button type="button" data-friend-theme="system" aria-pressed="true" data-i18n="phoneLabel">Phone</button>
+            <button type="button" data-friend-theme="day" aria-pressed="false" data-i18n="dayLabel">Day</button>
+            <button type="button" data-friend-theme="night" aria-pressed="false" data-i18n="nightLabel">Night desk</button>
+          </div>
+          <div class="pp-links">
+            <button type="button" data-goto="wallet" data-i18n="backWallet">Back to the Wallet</button>
+            <button type="button" data-goto="home" data-i18n="backHome">Back to Sphere</button>
+          </div>
+        </div>
+      </details>
     </div>
   </main>
 
@@ -1386,7 +1447,7 @@
     <button class="wbtn" type="button" id="ovClose" data-i18n="w_close">Close</button>
   </div>
 
-<footer>
+<footer id="siteFooter">
   <div class="wrap foot">
     <a class="brand" href="#top" data-goto="home"><span class="orb" aria-hidden="true"></span>Sphere</a>
     <a href="#cloud" data-goto="privacy" data-i18n="privacy">Privacy</a>
@@ -1401,6 +1462,7 @@
   </div>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 var STRINGS = {
 en:{
@@ -1470,7 +1532,7 @@ en:{
   autoOn:"Autonomous mode on — Sphere files new captures.",
   sortingConsent:"Sorting uses Sphere Cloud. Sphere asks first.",
   s4h:"Draft a message from your capture.",
-  s4p:"Framing writes the message that goes with your capture, in any of 72 languages. You edit it. Nothing is sent until you accept.",
+  s4p:"Framing writes the message that goes with your capture, in any of 72 languages. You edit it. Nothing is copied until you accept.",
   captureLabel:"Your capture",
   captureBody:"The landlord confirmed the deposit returns in full next week. Keys go back on Friday.",
   framingNote:"Framing uses Sphere Cloud. Sphere asks first.",
@@ -1508,15 +1570,14 @@ en:{
   settingsD:"Theme, sounds, Sphere Cloud and languages — the home page you open from the sphere menu. Try the toggles.",
   settingsTitle:"Settings", themeLabel:"THEME", phoneLabel:"Phone", prefsLabel:"PREFERENCES",
   scrollSound:"Scroll sound", screenText:"Screen text", sphereCloudLabel:"SPHERE CLOUD",
-  framingLabel:"Framing", framingLang:"In any of 72 languages", cloudReading:"Cloud reading",
-  freeLabel:"Free", resetsLabel:"resets 1 Jan",
-  framingsLeft:"30 framings a month",
-  usageLine:"Sorting 466 of 1000 · Cloud reading 17 of 300",
-  allOpen:"All features open while plans are being set up.",
-  plusLine:"300 framings a month, sorting and project briefs.",
-  getPlus:"Get Plus", plusNoPrice:"See Google Play for Plus.", haveCode:"Have a code?",
-  accountLabel:"ACCOUNT", organiseLabel:"Organise", manageLabel:"Manage",
-  settingsFoot:"Captures stay on your phone. Framing and sorting send a capture’s text to Sphere Cloud. Cloud reading sends a capture’s image.",
+  framingLabel:"Framing", framingSub:"Sends text to Sphere Cloud", cloudReading:"Cloud reading",
+  freeLabel:"Free",
+  framingsLeft:"framings left",
+  getPlus:"Get Plus", haveCode:"Have a code?",
+  renewLine:"Renews automatically. Cancel anytime in Google Play.",
+  accountLabel:"Account", organiseLabel:"Organise",
+  settingsFoot:"Captures stay on your phone. Framing and sorting send a capture’s text to Sphere Cloud. Cloud reading sends its image.",
+  signedInAs:"Signed in as", privacyPolicy:"Privacy policy", deleteAccount:"Delete account",
   joinH:"Be first to know.",
   joinP:"Sphere is coming soon to Google Play. Join the list and we will send one email at launch.",
   accountLine:"An account is required to capture.",
@@ -1531,7 +1592,7 @@ en:{
   w_lead:"The first time you open the Wallet, your account gets five gift cards with SPHR codes — no refill. Each card gives one friend 30 days of Plus.",
   w_lead2:"No card needed. Nothing renews.", w_cta:"How it works",
   w_tap_open:"Tap the wallet to open it", w_tap_card:"Tap a card to see it up close",
-  w_wallet_label:"Sphere Wallet with five gift cards", w_case:"SPHERE WALLET",
+  w_wallet_label:"Sphere Wallet with five gift cards",
   w_close:"Close", w_up_close:"This is the image your friend receives.",
   set_title:"Five cards. One set.",
   set_body:"Each card has its own design. You keep the set and give them one by one.",
@@ -1539,7 +1600,7 @@ en:{
   give_1_t:"Open the Wallet", give_1_b:"In Sphere, open Settings → Gifts → Wallet. The five card edges show how many you have left.",
   give_2_t:"Pick a card", give_2_b:"Tap a card. It lifts out of the wallet.",
   give_3_t:"Share it", give_3_b:"Send it as an image to any chat. “Add my name” is drawn into the image only — never saved or sent.",
-  give_note:"The shared image is 1080 × 1350 with square corners. The code and link are printed on the card, and the share carries the link on its own, with no caption.",
+  give_note:"The code and link are printed on the card, and the share carries the link on its own, with no caption.",
   mock_wallet:"Wallet", mock_count:"5 cards to give", mock_addname:"Add my name", mock_share:"Share card",
   friend_eyebrow:"Your friend", friend_title:"What your friend does.",
   friend_1:"Opens the link on the card.", friend_2:"Gets Sphere from Google Play.",
@@ -1567,23 +1628,24 @@ en:{
   g_title_page:"A gift of Sphere Plus", g_eyebrow:"A gift for you",
   g_title:"You have 30 days of Plus.",
   g_lead:"A gift from a Sphere user. Sphere moves what you read in one app into another, from a floating sphere.",
-  g_code_label:"Your code", g_copy:"Copy", g_copied:"Copied",
+  g_code_label:"Your code", g_copy:"Copy", g_copied:"✓ Copied",
   g_play:"Get Sphere on Google Play", g_open:"I already have Sphere",
   g_steps_title:"How to redeem",
   g_step_1:"Get Sphere from Google Play.", g_step_2:"Open Sphere and sign in.",
   g_step_3:"Tap Redeem. The code is already filled in.",
   g_byhand:"No Redeem button? In Sphere, open Settings. Under your plan, tap Have a code? and type the code.",
   g_not_android:"Sphere is an Android app. Open this page on your Android phone. Your code works there.",
-  g_soon:"Sphere is not on Google Play yet. Keep this code. It works for 12 months.",
+  g_soon:"Sphere is not on Google Play yet. Keep this code.",
   g_fine_1:"30 days of Plus. Nothing to pay, no card, no renewal. Sphere checks the code when you redeem it.",
   g_fine_2:"Gift cards are for accounts without paid Plus that have not had a gift. Each account can use one gift card.",
   g_fine_3:"This code is from Sphere. It is not a Google Play code.",
-  g_more:"About the Wallet",
+  g_more:"About the Wallet", g_already:"Already have Sphere?", g_open_link:"Open this link on your phone.",
+  g_qr:"Scan to open this page on your phone.",
   g_bad_title:"This link is missing its code.", g_bad_body:"Check the link on the card, or type the code below.",
-  protoStates:"Prototype states — try each one", stAndroid:"Android", stNotAndroid:"Not Android",
+  protoStates:"Prototype states — not for production", stAndroid:"Android", stNotAndroid:"Not Android",
   stPlaySoon:"Play not live", stBroken:"Broken link",
   devNoteTitle:"Wallet — note for the website dev teams.",
-  devNote:"0.11.5 final UI (17 Dec): the UI is finalised and 0.11.5 is live through Play, with fixes tested and running smoothly; fresh S24 screenshots and recordings of 0.11.5 are now unblocked and should replace the current clips and any design-board renders on the product page and the Play listing. No Plus prices are shown anywhere on the site until they are set in Play — Free is 30 framings a month, Plus is 300 framings a month with sorting and project briefs. Framing works in any of 72 languages. The two backup AI providers are not named anywhere yet; naming waits until one is switched on and where it processes data is confirmed. Wallet discrepancy flagged, not published: one source describes the Wallet cards as monthly, the settled copy says five cards with no refill — the site keeps the no-refill copy until the owner confirms which is right. Gift links use package app.scrollrsi.sphere: the Play button carries the code into the app via the install referrer, and the open-in-app link is an intent for that package with the Play page as fallback; the gift page itself never looks the code up and never asks visitors for anything. In production, every /g/<code> page carries noindex, nofollow and no-referrer; the code is never logged in analytics, error reports or server logs; link previews use one generic image and title for every code, with the code never in the title or og tags; /.well-known/assetlinks.json (with the Play app-signing fingerprint copied from Play Console → App integrity) makes /g/* open Sphere directly when it is installed — until that file is in place, gift links open this web page instead of Sphere and the typed code under “Have a code?” still works; and any /g/<anything> path returns the friend page (200), never a 404 — the page itself shows the broken-link state. Wallet ships in app 0.11.5, but the Wallet backend is not deployed yet: the fixes are committed and pass 35/35 backend tests — one gift per account enforced inside the redeem transaction (two simultaneous redeems, exactly one goes through), codes typed without dashes read as SPHR-XXX-XXX, and a card that reaches 12 months without being given quietly re-minted in the same slot when the Wallet opens (not a refill; a given card is never replaced) — but the push to sphere-v2-ladder was denied, and that push is the deploy step for Sphere Cloud (sphere-v2-languages has been pushed so both lines carry the same backend code). Until that deploy lands, the app’s cards show “Not ready yet”, so the site must not promise live gifting; the Play listing is not confirmed public yet either, so the friend page defaults to the “not on Google Play yet” state (playLive = false). Still needed owner-side before gift links work fully: the /g/<code> page and assetlinks.json with the Play app-signing fingerprint — until then gift links open this web page and typing the code under “Have a code?” works. One decision is still open before production (no site copy change until it is made): free Plus by new accounts — Wallet opens only after an account is 7 days old, gift cards redeemable only by accounts under 30 days old, or accept the risk for now. The code field accepts SPHR plus six characters with or without dashes, any case or spaces. Wallet words join the same single English wording list as the rest of the site: translated once per language through Sphere Cloud, stored and shared, English fallback per line, right-to-left for Arabic, Hebrew, Persian and Urdu — no separate French/Arabic versions, and Français/Arabic stay tucked inside the globe Languages menu."
+  devNote:"0.11.5 final UI (17 Dec): the UI is finalised and 0.11.5 is live through Play, with fixes tested and running smoothly; fresh S24 screenshots and recordings of 0.11.5 are now unblocked and should replace the current clips and any design-board renders on the product page and the Play listing. No Plus prices are shown anywhere on the site until they are set in Play — Free is 30 framings a month, Plus is 300 framings a month with sorting and project briefs. Framing works in any of 72 languages. The two backup AI providers are not named anywhere yet; naming waits until one is switched on and where it processes data is confirmed. Wallet discrepancy flagged, not published: one source describes the Wallet cards as monthly, the settled copy says five cards with no refill — the site keeps the no-refill copy until the owner confirms which is right. Gift links use package app.scrollrsi.sphere: the Play button carries the code into the app via the install referrer, and the open-in-app link is an intent for that package with the Play page as fallback; the gift page itself never looks the code up and never asks visitors for anything. In production, every /g/<code> page carries noindex, nofollow and no-referrer; the code is never logged in analytics, error reports or server logs; link previews use one generic image and title for every code, with the code never in the title or og tags; /.well-known/assetlinks.json (with the Play app-signing fingerprint copied from Play Console → App integrity) makes /g/* open Sphere directly when it is installed — until that file is in place, gift links open this web page instead of Sphere and the typed code under “Have a code?” still works; and any /g/<anything> path returns the friend page (200), never a 404 — the page itself shows the broken-link state. Wallet ships in app 0.11.5, but the Wallet backend is not deployed yet: the fixes are committed and pass 35/35 backend tests — one gift per account enforced inside the redeem transaction (two simultaneous redeems, exactly one goes through), codes typed without dashes read as SPHR-XXX-XXX, and a card that reaches 12 months without being given quietly re-minted in the same slot when the Wallet opens (not a refill; a given card is never replaced) — but the push to sphere-v2-ladder was denied, and that push is the deploy step for Sphere Cloud (sphere-v2-languages has been pushed so both lines carry the same backend code). Until that deploy lands, the app’s cards show “Not ready yet”, so the site must not promise live gifting; the Play listing is not confirmed public yet either, so the friend page defaults to the “not on Google Play yet” state (playLive = false). Still needed owner-side before gift links work fully: the /g/<code> page and assetlinks.json with the Play app-signing fingerprint — until then gift links open this web page and typing the code under “Have a code?” works. One decision is still open before production (no site copy change until it is made): free Plus by new accounts — Wallet opens only after an account is 7 days old, gift cards redeemable only by accounts under 30 days old, or accept the risk for now. The code field accepts SPHR plus six characters with or without dashes, any case or spaces. Wallet words join the same single English wording list as the rest of the site: translated once per language through Sphere Cloud, stored and shared, English fallback per line, right-to-left for Arabic, Hebrew, Persian and Urdu — no separate French/Arabic versions, and Français/Arabic stay tucked inside the globe Languages menu. 18 Dec side-by-side round: the Wallet case is now the compact leather holder (W1–W6 — 244dp wide in app, a pocket per card, 48dp strips, last card about 54% visible, stitching, pressed-in initial stamp in-app only, never on cards or the share image) and Wallet headings are Sora; the friend page is rebuilt to G1–G6 as a standalone page (Sphere mark only, no site nav, no Back to the Wallet, no state switcher in the normal view — prototype states sit behind a marked disclosure), Emerald card tilted with no sender name and no “1 of 5”, outline Copy showing “✓ Copied” for 2 seconds, three steps, desktop two columns with a QR of the page’s own gift link, “Already have Sphere? Open this link on your phone.” footer, theme following the visitor’s system with dark as default, and the launch state “Sphere is not on Google Play yet. Keep this code.” while playLive = false; Settings matches the 0.11.5 compact card from the fresh screenshots (Day/Night desk/Phone pills, Scroll sound and Screen text, Framing “Sends text to Sphere Cloud”, Cloud reading, Languages with its current value, dark-green Free card with framings progress, gold Get Plus pill with no price beside Have a code?, Wallet 5 / Organise / Account pills, privacy line with a generic signed-in email, Privacy policy / Delete account links — no usage figures, no prices); language auto-detection is fixed so an Arabic browser opens in Arabic right-to-left, a manual Languages choice is remembered and always wins over detection; framing copy reads “Nothing is copied until you accept.”, the sphere menu’s large capture oval is pink by day and emerald at Night desk, and the share-image size note is off the Wallet page. Recordings are unchanged, still private-review only until the fresh S24 captures replace them."
 
 },
 fr:{
@@ -1653,7 +1715,7 @@ fr:{
   autoOn:"Mode autonome activé — Sphere classe les nouvelles captures.",
   sortingConsent:"Sorting utilise Sphere Cloud. Sphere demande d'abord.",
   s4h:"Rédigez un message à partir de votre capture.",
-  s4p:"Framing écrit le message qui accompagne votre capture, dans l'une des 72 langues. Vous le modifiez. Rien n'est envoyé avant votre accord.",
+  s4p:"Framing écrit le message qui accompagne votre capture, dans l'une des 72 langues. Vous le modifiez. Rien n'est copié avant votre accord.",
   captureLabel:"Votre capture",
   captureBody:"Le propriétaire a confirmé que la caution revient en totalité la semaine prochaine. Les clés sont rendues vendredi.",
   framingNote:"Framing utilise Sphere Cloud. Sphere demande d'abord.",
@@ -1691,15 +1753,14 @@ fr:{
   settingsD:"Thème, sons, Sphere Cloud et langues — la page d’accueil que vous ouvrez depuis le menu de la sphère. Essayez les interrupteurs.",
   settingsTitle:"Réglages", themeLabel:"THÈME", phoneLabel:"Téléphone", prefsLabel:"PRÉFÉRENCES",
   scrollSound:"Son de défilement", screenText:"Texte à l’écran", sphereCloudLabel:"SPHERE CLOUD",
-  framingLabel:"Framing", framingLang:"Dans l'une des 72 langues", cloudReading:"Lecture cloud",
-  freeLabel:"Gratuit", resetsLabel:"réinitialisé le 1er janv.",
-  framingsLeft:"30 Framings par mois",
-  usageLine:"Sorting 466 sur 1000 · Lecture cloud 17 sur 300",
-  allOpen:"Toutes les fonctions sont ouvertes pendant la mise en place des offres.",
-  plusLine:"300 Framings par mois, Sorting et résumés de projet.",
-  getPlus:"Passer à Plus", plusNoPrice:"Voir Google Play pour Plus.", haveCode:"Vous avez un code ?",
-  accountLabel:"COMPTE", organiseLabel:"Organiser", manageLabel:"Gérer",
-  settingsFoot:"Les captures restent sur votre téléphone. Framing et Sorting envoient le texte d’une capture à Sphere Cloud. La lecture cloud envoie l’image d’une capture.",
+  framingLabel:"Framing", framingSub:"Envoie le texte à Sphere Cloud", cloudReading:"Lecture cloud",
+  freeLabel:"Gratuit",
+  framingsLeft:"Framings restants",
+  getPlus:"Passer à Plus", haveCode:"Vous avez un code ?",
+  renewLine:"Renouvellement automatique. Annulez à tout moment dans Google Play.",
+  accountLabel:"Compte", organiseLabel:"Organiser",
+  settingsFoot:"Les captures restent sur votre téléphone. Framing et Sorting envoient le texte d’une capture à Sphere Cloud. La lecture cloud envoie son image.",
+  signedInAs:"Connecté en tant que", privacyPolicy:"Politique de confidentialité", deleteAccount:"Supprimer le compte",
   joinH:"Soyez parmi les premiers informés.",
   joinP:"Sphere arrive bientôt sur Google Play. Rejoignez la liste et nous enverrons un seul e-mail au lancement.",
   accountLine:"Un compte est requis pour capturer.",
@@ -1714,7 +1775,7 @@ fr:{
   w_lead:"La première fois que vous ouvrez le Portefeuille, votre compte reçoit cinq cartes cadeaux avec des codes SPHR — sans recharge. Chaque carte offre à un ami 30 jours de Plus.",
   w_lead2:"Aucune carte requise. Rien ne se renouvelle.", w_cta:"Comment ça marche",
   w_tap_open:"Touchez le portefeuille pour l'ouvrir", w_tap_card:"Touchez une carte pour la voir de près",
-  w_wallet_label:"Portefeuille Sphere avec cinq cartes cadeaux", w_case:"SPHERE WALLET",
+  w_wallet_label:"Portefeuille Sphere avec cinq cartes cadeaux",
   w_close:"Fermer", w_up_close:"C'est l'image que votre ami reçoit.",
   set_title:"Cinq cartes. Un jeu.",
   set_body:"Chaque carte a son propre motif. Vous gardez le jeu et vous les offrez une par une.",
@@ -1722,7 +1783,7 @@ fr:{
   give_1_t:"Ouvrez le Portefeuille", give_1_b:"Dans Sphere, ouvrez Réglages → Cadeaux → Portefeuille. Les cinq bords de cartes montrent combien il vous en reste.",
   give_2_t:"Choisissez une carte", give_2_b:"Touchez une carte. Elle sort du portefeuille.",
   give_3_t:"Partagez-la", give_3_b:"Envoyez-la en image dans n'importe quelle discussion. « Ajouter mon nom » est dessiné dans l'image seulement — jamais enregistré ni envoyé.",
-  give_note:"L'image partagée fait 1080 × 1350, avec des coins carrés. Le code et le lien sont imprimés sur la carte, et le partage emporte le lien seul, sans légende.",
+  give_note:"Le code et le lien sont imprimés sur la carte, et le partage emporte le lien seul, sans légende.",
   mock_wallet:"Portefeuille", mock_count:"5 cartes à offrir", mock_addname:"Ajouter mon nom", mock_share:"Partager la carte",
   friend_eyebrow:"Votre ami", friend_title:"Ce que fait votre ami.",
   friend_1:"Il ouvre le lien sur la carte.", friend_2:"Il obtient Sphere sur Google Play.",
@@ -1750,23 +1811,24 @@ fr:{
   g_title_page:"Un cadeau Sphere Plus", g_eyebrow:"Un cadeau pour vous",
   g_title:"Vous avez 30 jours de Plus.",
   g_lead:"Un cadeau d'un utilisateur de Sphere. Sphere déplace ce que vous lisez d'une application à une autre, depuis une sphère flottante.",
-  g_code_label:"Votre code", g_copy:"Copier", g_copied:"Copié",
+  g_code_label:"Votre code", g_copy:"Copier", g_copied:"✓ Copié",
   g_play:"Obtenir Sphere sur Google Play", g_open:"J'ai déjà Sphere",
   g_steps_title:"Comment l'utiliser",
   g_step_1:"Obtenez Sphere sur Google Play.", g_step_2:"Ouvrez Sphere et connectez-vous.",
   g_step_3:"Touchez Utiliser. Le code est déjà rempli.",
   g_byhand:"Pas de bouton Utiliser ? Dans Sphere, ouvrez Réglages. Sous votre offre, touchez Vous avez un code ? et saisissez le code.",
   g_not_android:"Sphere est une application Android. Ouvrez cette page sur votre téléphone Android. Votre code y fonctionne.",
-  g_soon:"Sphere n'est pas encore sur Google Play. Gardez ce code. Il fonctionne pendant 12 mois.",
+  g_soon:"Sphere n'est pas encore sur Google Play. Gardez ce code.",
   g_fine_1:"30 jours de Plus. Rien à payer, aucune carte, aucun renouvellement. Sphere vérifie le code quand vous l'utilisez.",
   g_fine_2:"Les cartes cadeaux sont pour les comptes sans Plus payant qui n'ont pas encore reçu de cadeau. Chaque compte peut utiliser une carte cadeau.",
   g_fine_3:"Ce code vient de Sphere. Ce n'est pas un code Google Play.",
-  g_more:"À propos du Portefeuille",
+  g_more:"À propos du Portefeuille", g_already:"Vous avez déjà Sphere ?", g_open_link:"Ouvrez ce lien sur votre téléphone.",
+  g_qr:"Scannez pour ouvrir cette page sur votre téléphone.",
   g_bad_title:"Ce lien n'a pas son code.", g_bad_body:"Vérifiez le lien sur la carte, ou saisissez le code ci-dessous.",
-  protoStates:"États du prototype — essayez chacun", stAndroid:"Android", stNotAndroid:"Pas Android",
+  protoStates:"États du prototype — pas pour la production", stAndroid:"Android", stNotAndroid:"Pas Android",
   stPlaySoon:"Play pas encore en ligne", stBroken:"Lien cassé",
   devNoteTitle:"Portefeuille — note pour les équipes du site.",
-  devNote:"Interface finale 0.11.5 (17 déc.) : l'interface est finalisée et la 0.11.5 est en ligne via Play, correctifs testés et fonctionnement fluide ; les captures et enregistrements S24 frais de la 0.11.5 sont maintenant débloqués et doivent remplacer les clips actuels et tout rendu de planche de design sur la page produit et la fiche Play. Aucun prix Plus n'est affiché sur le site tant qu'ils ne sont pas définis dans Play — Gratuit : 30 Framings par mois, Plus : 300 Framings par mois avec Sorting et résumés de projet. Framing fonctionne dans l'une des 72 langues. Les deux fournisseurs d'IA de secours ne sont nommés nulle part pour l'instant ; les nommer attend qu'un soit activé et que le lieu de traitement des données soit confirmé. Divergence Portefeuille signalée, non publiée : une source décrit les cartes du Portefeuille comme mensuelles, le texte arrêté dit cinq cartes sans recharge — le site garde le texte sans recharge jusqu'à confirmation du propriétaire. Les liens cadeaux utilisent le package app.scrollrsi.sphere : le bouton Play emporte le code dans l'application via le referrer d'installation, et le lien d'ouverture dans l'application est un intent pour ce package avec la page Play en repli ; la page cadeau elle-même ne vérifie jamais le code et ne demande jamais rien aux visiteurs. En production, chaque page /g/<code> porte noindex, nofollow et no-referrer ; le code n'est jamais journalisé dans les analyses, les rapports d'erreur ou les journaux du serveur ; les aperçus de lien utilisent une seule image et un seul titre génériques pour chaque code, sans jamais mettre le code dans le titre ou les balises og ; /.well-known/assetlinks.json (avec l'empreinte de signature Play copiée depuis Play Console → Intégrité de l'application) fait ouvrir Sphere directement par /g/* quand il est installé — tant que ce fichier n'est pas en place, les liens cadeaux ouvrent cette page web au lieu de Sphere et le code saisi sous « Vous avez un code ? » fonctionne toujours ; et tout chemin /g/<n'importe quoi> renvoie la page de l'ami (200), jamais une 404 — la page elle-même affiche l'état de lien cassé. Le Portefeuille arrive dans l'application 0.11.5, mais le backend du Portefeuille n'est pas encore déployé : les correctifs sont validés et passent 35/35 tests backend — un seul cadeau par compte, appliqué dans la transaction d'utilisation (deux utilisations simultanées, une seule passe), codes saisis sans tirets lus comme SPHR-XXX-XXX, et carte atteignant 12 mois sans avoir été donnée discrètement régénérée dans le même emplacement à l'ouverture du Portefeuille (pas une recharge ; une carte donnée n'est jamais remplacée) — mais le push vers sphere-v2-ladder a été refusé, et ce push est l'étape de déploiement de Sphere Cloud (sphere-v2-languages a été poussée pour que les deux branches portent le même code backend). Jusqu'à ce déploiement, les cartes de l'application affichent « Pas encore prêt », donc le site ne doit pas promettre de cadeaux actifs ; la fiche Play n'est pas non plus confirmée publique, donc la page de l'ami affiche par défaut l'état « pas encore sur Google Play » (playLive = false). Encore nécessaires côté propriétaire avant que les liens cadeaux fonctionnent pleinement : la page /g/<code> et assetlinks.json avec l'empreinte de signature Play — jusque-là, les liens cadeaux ouvrent cette page web et la saisie du code sous « Vous avez un code ? » fonctionne. Une décision reste ouverte avant la production (aucun changement de texte sur le site tant qu'elle n'est pas prise) : Plus gratuit par nouveaux comptes — Portefeuille ouvert seulement après 7 jours d'ancienneté du compte, cartes utilisables seulement par des comptes de moins de 30 jours, ou accepter le risque pour l'instant. Le champ de code accepte SPHR plus six caractères, avec ou sans tirets, quelle que soit la casse ou les espaces. Les textes du Portefeuille rejoignent la même liste unique de textes en anglais que le reste du site : traduits une fois par langue via Sphere Cloud, enregistrés et partagés, repli en anglais ligne par ligne, de droite à gauche pour l'arabe, l'hébreu, le persan et l'ourdou — pas de versions française/arabe séparées, et Français/Arabic restent dans le menu Langues."
+  devNote:"Interface finale 0.11.5 (17 déc.) : l'interface est finalisée et la 0.11.5 est en ligne via Play, correctifs testés et fonctionnement fluide ; les captures et enregistrements S24 frais de la 0.11.5 sont maintenant débloqués et doivent remplacer les clips actuels et tout rendu de planche de design sur la page produit et la fiche Play. Aucun prix Plus n'est affiché sur le site tant qu'ils ne sont pas définis dans Play — Gratuit : 30 Framings par mois, Plus : 300 Framings par mois avec Sorting et résumés de projet. Framing fonctionne dans l'une des 72 langues. Les deux fournisseurs d'IA de secours ne sont nommés nulle part pour l'instant ; les nommer attend qu'un soit activé et que le lieu de traitement des données soit confirmé. Divergence Portefeuille signalée, non publiée : une source décrit les cartes du Portefeuille comme mensuelles, le texte arrêté dit cinq cartes sans recharge — le site garde le texte sans recharge jusqu'à confirmation du propriétaire. Les liens cadeaux utilisent le package app.scrollrsi.sphere : le bouton Play emporte le code dans l'application via le referrer d'installation, et le lien d'ouverture dans l'application est un intent pour ce package avec la page Play en repli ; la page cadeau elle-même ne vérifie jamais le code et ne demande jamais rien aux visiteurs. En production, chaque page /g/<code> porte noindex, nofollow et no-referrer ; le code n'est jamais journalisé dans les analyses, les rapports d'erreur ou les journaux du serveur ; les aperçus de lien utilisent une seule image et un seul titre génériques pour chaque code, sans jamais mettre le code dans le titre ou les balises og ; /.well-known/assetlinks.json (avec l'empreinte de signature Play copiée depuis Play Console → Intégrité de l'application) fait ouvrir Sphere directement par /g/* quand il est installé — tant que ce fichier n'est pas en place, les liens cadeaux ouvrent cette page web au lieu de Sphere et le code saisi sous « Vous avez un code ? » fonctionne toujours ; et tout chemin /g/<n'importe quoi> renvoie la page de l'ami (200), jamais une 404 — la page elle-même affiche l'état de lien cassé. Le Portefeuille arrive dans l'application 0.11.5, mais le backend du Portefeuille n'est pas encore déployé : les correctifs sont validés et passent 35/35 tests backend — un seul cadeau par compte, appliqué dans la transaction d'utilisation (deux utilisations simultanées, une seule passe), codes saisis sans tirets lus comme SPHR-XXX-XXX, et carte atteignant 12 mois sans avoir été donnée discrètement régénérée dans le même emplacement à l'ouverture du Portefeuille (pas une recharge ; une carte donnée n'est jamais remplacée) — mais le push vers sphere-v2-ladder a été refusé, et ce push est l'étape de déploiement de Sphere Cloud (sphere-v2-languages a été poussée pour que les deux branches portent le même code backend). Jusqu'à ce déploiement, les cartes de l'application affichent « Pas encore prêt », donc le site ne doit pas promettre de cadeaux actifs ; la fiche Play n'est pas non plus confirmée publique, donc la page de l'ami affiche par défaut l'état « pas encore sur Google Play » (playLive = false). Encore nécessaires côté propriétaire avant que les liens cadeaux fonctionnent pleinement : la page /g/<code> et assetlinks.json avec l'empreinte de signature Play — jusque-là, les liens cadeaux ouvrent cette page web et la saisie du code sous « Vous avez un code ? » fonctionne. Une décision reste ouverte avant la production (aucun changement de texte sur le site tant qu'elle n'est pas prise) : Plus gratuit par nouveaux comptes — Portefeuille ouvert seulement après 7 jours d'ancienneté du compte, cartes utilisables seulement par des comptes de moins de 30 jours, ou accepter le risque pour l'instant. Le champ de code accepte SPHR plus six caractères, avec ou sans tirets, quelle que soit la casse ou les espaces. Les textes du Portefeuille rejoignent la même liste unique de textes en anglais que le reste du site : traduits une fois par langue via Sphere Cloud, enregistrés et partagés, repli en anglais ligne par ligne, de droite à gauche pour l'arabe, l'hébreu, le persan et l'ourdou — pas de versions française/arabe séparées, et Français/Arabic restent dans le menu Langues. Tour du 18 déc. : le Portefeuille est maintenant le support compact en cuir (W1–W6), la page de l’ami est reconstruite selon G1–G6 en page autonome suivant le thème du visiteur (sombre par défaut), les Réglages correspondent à la carte compacte 0.11.5 des nouvelles captures (sans chiffres d’utilisation ni prix), et la détection de langue ouvre un navigateur arabe en arabe, de droite à gauche, un choix manuel étant mémorisé et prioritaire. Les enregistrements sont inchangés, en attente des captures S24 fraîches."
 
 },
 ar:{
@@ -1836,7 +1898,7 @@ ar:{
   autoOn:"الوضع المستقل مفعّل — يصنّف Sphere اللقطات الجديدة.",
   sortingConsent:"يستخدم Sorting خدمة Sphere Cloud. يسأل Sphere أولًا.",
   s4h:"صُغ رسالة من لقطتك.",
-  s4p:"يكتب Framing الرسالة التي ترافق لقطتك، بأيٍّ من 72 لغة. أنت تحرّرها. لا يُرسل شيء قبل موافقتك.",
+  s4p:"يكتب Framing الرسالة التي ترافق لقطتك، بأيٍّ من 72 لغة. أنت تحرّرها. لا يُنسخ شيء قبل موافقتك.",
   captureLabel:"لقطتك",
   captureBody:"أكّد المالك أن الوديعة ستعود كاملة الأسبوع المقبل. تُعاد المفاتيح يوم الجمعة.",
   framingNote:"يستخدم Framing خدمة Sphere Cloud. يسأل Sphere أولًا.",
@@ -1874,15 +1936,14 @@ ar:{
   settingsD:"المظهر والأصوات وSphere Cloud واللغات — الصفحة الرئيسية التي تفتحها من قائمة الكرة. جرّب المفاتيح.",
   settingsTitle:"الإعدادات", themeLabel:"المظهر", phoneLabel:"الهاتف", prefsLabel:"التفضيلات",
   scrollSound:"صوت التمرير", screenText:"نص الشاشة", sphereCloudLabel:"SPHERE CLOUD",
-  framingLabel:"الصياغة", framingLang:"بأيٍّ من 72 لغة", cloudReading:"القراءة السحابية",
-  freeLabel:"مجاني", resetsLabel:"يُعاد في 1 يناير",
-  framingsLeft:"30 صياغة شهريًا",
-  usageLine:"التصنيف 466 من 1000 · القراءة السحابية 17 من 300",
-  allOpen:"جميع الميزات مفتوحة أثناء إعداد الخطط.",
-  plusLine:"300 صياغة شهريًا، والتصنيف وملخصات المشاريع.",
-  getPlus:"احصل على Plus", plusNoPrice:"انظر Google Play لمعرفة Plus.", haveCode:"لديك رمز؟",
-  accountLabel:"الحساب", organiseLabel:"تنظيم", manageLabel:"إدارة",
-  settingsFoot:"تبقى اللقطات على هاتفك. ترسل الصياغة والتصنيف نص اللقطة إلى Sphere Cloud. وترسل القراءة السحابية صورة اللقطة.",
+  framingLabel:"الصياغة", framingSub:"يرسل النص إلى Sphere Cloud", cloudReading:"القراءة السحابية",
+  freeLabel:"مجاني",
+  framingsLeft:"صياغات متبقية",
+  getPlus:"احصل على Plus", haveCode:"لديك رمز؟",
+  renewLine:"يتجدد تلقائيًا. ألغِ في أي وقت في Google Play.",
+  accountLabel:"الحساب", organiseLabel:"تنظيم",
+  settingsFoot:"تبقى اللقطات على هاتفك. ترسل الصياغة والتصنيف نص اللقطة إلى Sphere Cloud. وترسل القراءة السحابية صورتها.",
+  signedInAs:"مسجّل الدخول باسم", privacyPolicy:"سياسة الخصوصية", deleteAccount:"حذف الحساب",
   joinH:"كن من أوائل من يعرف.",
   joinP:"Sphere قادم قريبًا إلى Google Play. انضم إلى القائمة وسنرسل رسالة واحدة عند الإطلاق.",
   accountLine:"يلزم حساب للالتقاط.",
@@ -1897,7 +1958,7 @@ ar:{
   w_lead:"في أول مرة تفتح فيها المحفظة، يحصل حسابك على خمس بطاقات هدايا برموز SPHR — دون إعادة تعبئة. كل بطاقة تمنح صديقًا واحدًا 30 يومًا من Plus.",
   w_lead2:"لا حاجة إلى بطاقة. ولا شيء يُجدَّد.", w_cta:"كيف يعمل",
   w_tap_open:"انقر على المحفظة لفتحها", w_tap_card:"انقر على بطاقة لرؤيتها عن قرب",
-  w_wallet_label:"محفظة Sphere فيها خمس بطاقات هدايا", w_case:"SPHERE WALLET",
+  w_wallet_label:"محفظة Sphere فيها خمس بطاقات هدايا",
   w_close:"إغلاق", w_up_close:"هذه هي الصورة التي يتلقاها صديقك.",
   set_title:"خمس بطاقات. مجموعة واحدة.",
   set_body:"لكل بطاقة تصميمها الخاص. تحتفظ بالمجموعة وتهديها واحدة تلو الأخرى.",
@@ -1905,7 +1966,7 @@ ar:{
   give_1_t:"افتح المحفظة", give_1_b:"في Sphere، افتح الإعدادات ← الهدايا ← المحفظة. وتُظهر حواف البطاقات الخمس عدد ما تبقّى لديك.",
   give_2_t:"اختر بطاقة", give_2_b:"انقر على بطاقة. فتخرج من المحفظة.",
   give_3_t:"شاركها", give_3_b:"أرسلها صورةً إلى أي محادثة. يُرسم «إضافة اسمي» داخل الصورة فقط — ولا يُحفظ ولا يُرسل أبدًا.",
-  give_note:"الصورة المشتركة بمقاس 1080 × 1350 وبزوايا مربعة. الرمز والرابط مطبوعان على البطاقة، والمشاركة تحمل الرابط وحده دون أي تعليق.",
+  give_note:"الرمز والرابط مطبوعان على البطاقة، والمشاركة تحمل الرابط وحده دون أي تعليق.",
   mock_wallet:"المحفظة", mock_count:"5 بطاقات للإهداء", mock_addname:"إضافة اسمي", mock_share:"مشاركة البطاقة",
   friend_eyebrow:"صديقك", friend_title:"ما الذي يفعله صديقك.",
   friend_1:"يفتح الرابط الموجود على البطاقة.", friend_2:"يحصل على Sphere من Google Play.",
@@ -1933,29 +1994,32 @@ ar:{
   g_title_page:"هدية من Sphere Plus", g_eyebrow:"هدية لك",
   g_title:"لديك 30 يومًا من Plus.",
   g_lead:"هدية من مستخدم Sphere. ينقل Sphere ما تقرأه من تطبيق إلى آخر، من كرة عائمة.",
-  g_code_label:"رمزك", g_copy:"نسخ", g_copied:"تم النسخ",
+  g_code_label:"رمزك", g_copy:"نسخ", g_copied:"✓ تم النسخ",
   g_play:"احصل على Sphere من Google Play", g_open:"لديّ Sphere بالفعل",
   g_steps_title:"كيف تستردها",
   g_step_1:"احصل على Sphere من Google Play.", g_step_2:"افتح Sphere وسجّل الدخول.",
   g_step_3:"انقر على استرداد. والرمز مملوء مسبقًا.",
   g_byhand:"لا يوجد زر استرداد؟ في Sphere، افتح الإعدادات. وتحت خطتك، انقر على لديك رمز؟ واكتب الرمز.",
   g_not_android:"Sphere تطبيق لنظام Android. افتح هذه الصفحة على هاتفك الذي يعمل بنظام Android. وسيعمل رمزك هناك.",
-  g_soon:"Sphere ليس على Google Play بعد. احتفظ بهذا الرمز. فهو يعمل لمدة 12 شهرًا.",
+  g_soon:"Sphere ليس على Google Play بعد. احتفظ بهذا الرمز.",
   g_fine_1:"30 يومًا من Plus. لا شيء تدفعه، ولا بطاقة، ولا تجديد. يتحقق Sphere من الرمز عندما تسترده.",
   g_fine_2:"بطاقات الهدايا للحسابات التي ليس لديها Plus مدفوع ولم تحصل على هدية من قبل. وكل حساب يستطيع استخدام بطاقة هدية واحدة.",
   g_fine_3:"هذا الرمز من Sphere. وليس رمز Google Play.",
-  g_more:"حول المحفظة",
+  g_more:"حول المحفظة", g_already:"لديك Sphere بالفعل؟", g_open_link:"افتح هذا الرابط على هاتفك.",
+  g_qr:"امسح لفتح هذه الصفحة على هاتفك.",
   g_bad_title:"هذا الرابط ينقصه الرمز.", g_bad_body:"تحقق من الرابط الموجود على البطاقة، أو اكتب الرمز أدناه.",
-  protoStates:"حالات النموذج — جرّب كل واحدة", stAndroid:"Android", stNotAndroid:"ليس Android",
+  protoStates:"حالات النموذج — ليست للإنتاج", stAndroid:"Android", stNotAndroid:"ليس Android",
   stPlaySoon:"Play غير متاح بعد", stBroken:"رابط معطّل",
   devNoteTitle:"المحفظة — ملاحظة لفريقي تطوير الموقع.",
-  devNote:"واجهة 0.11.5 النهائية (17 ديسمبر): الواجهة مُنهاة و0.11.5 متاح عبر Play، مع اختبار الإصلاحات وعملها بسلاسة؛ ولقطات شاشة وتسجيلات S24 الجديدة لـ0.11.5 أصبحت ممكنة الآن ويجب أن تحل محل المقاطع الحالية وأي عروض من لوحات التصميم في صفحة المنتج وصفحة Play. لا تُعرض أي أسعار لـPlus في أي مكان في الموقع حتى تُحدَّد في Play — المجاني 30 صياغة شهريًا، وPlus 300 صياغة شهريًا مع التصنيف وملخصات المشاريع. وتعمل الصياغة بأيٍّ من 72 لغة. ومزوّدا الذكاء الاصطناعي الاحتياطيان غير مُسمَّيين في أي مكان بعد؛ وتسميتهما تنتظر تشغيل أحدهما وتأكيد مكان معالجة البيانات. تباين المحفظة مُعلَّم وغير منشور: مصدر يصف بطاقات المحفظة بأنها شهرية، والنص المستقر يقول خمس بطاقات دون إعادة تعبئة — ويبقي الموقع نص عدم إعادة التعبئة حتى يؤكد المالك أيهما الصحيح. تستخدم روابط الهدايا الحزمة app.scrollrsi.sphere: يحمل زر Play الرمز إلى التطبيق عبر مُحيل التثبيت، ورابط الفتح في التطبيق intent لتلك الحزمة مع صفحة Play بديلًا؛ وصفحة الهدية نفسها لا تتحقق من الرمز أبدًا ولا تطلب من الزوار شيئًا أبدًا. في الإنتاج، تحمل كل صفحة /g/<code> وسوم noindex وnofollow وno-referrer؛ ولا يُسجَّل الرمز أبدًا في التحليلات أو تقارير الأخطاء أو سجلات الخادم؛ وتستخدم معاينات الروابط صورة وعنوانًا عامين واحدين لكل رمز، دون وضع الرمز أبدًا في العنوان أو وسوم og؛ ويجعل /.well-known/assetlinks.json (مع بصمة توقيع Play المنسوخة من Play Console ← سلامة التطبيق) مسار /g/* يفتح Sphere مباشرة عند تثبيته — وحتى يوضع هذا الملف، تفتح روابط الهدايا صفحة الويب هذه بدل Sphere ويظل الرمز المكتوب تحت «لديك رمز؟» يعمل؛ وكل مسار /g/<أي شيء> يعيد صفحة الصديق (200)، لا خطأ 404 أبدًا — فالصفحة نفسها تُظهر حالة الرابط المعطّل. تصل المحفظة في التطبيق 0.11.5، لكن خلفية المحفظة لم تُنشر بعد: الإصلاحات مُثبَّتة وتنجح في 35/35 من اختبارات الخلفية — هدية واحدة لكل حساب تُفرض داخل معاملة الاسترداد نفسها (استردادان في اللحظة نفسها، واحد فقط يمر)، والرموز المكتوبة دون شرطات تُقرأ بصيغة SPHR-XXX-XXX، والبطاقة التي تبلغ 12 شهرًا دون أن تُهدى تُعاد صياغتها بهدوء في الموضع نفسه عند فتح المحفظة (ليست إعادة تعبئة؛ والبطاقة المُهداة لا تُستبدل أبدًا) — لكن الدفع إلى sphere-v2-ladder رُفض، وذلك الدفع هو خطوة نشر Sphere Cloud (وقد دُفع sphere-v2-languages لكي تحمل الخطّان كود الخلفية نفسه). وحتى يتم ذلك النشر، تُظهر بطاقات التطبيق «ليست جاهزة بعد»، لذا يجب ألا يعد الموقع بإهداء يعمل؛ ولم يُؤكَّد بعد أن صفحة Play عامة أيضًا، لذا تُظهر صفحة الصديق افتراضيًا حالة «ليس على Google Play بعد» (playLive = false). وما يزال مطلوبًا من جانب المالك قبل أن تعمل روابط الهدايا بالكامل: صفحة /g/<code> وملف assetlinks.json مع بصمة توقيع Play — وحتى ذلك الحين تفتح روابط الهدايا صفحة الويب هذه ويعمل كتابة الرمز تحت «لديك رمز؟». وتبقى قرارة واحدة مفتوحة قبل الإنتاج (دون تغيير في نصوص الموقع حتى تُتخذ): Plus المجاني عبر حسابات جديدة — لا تُفتح المحفظة إلا بعد 7 أيام من عمر الحساب، أو لا تُسترد بطاقات الهدايا إلا من حسابات عمرها أقل من 30 يومًا، أو قبول المخاطرة الآن. ويقبل حقل الرمز SPHR مع ستة أحرف، بشرطات أو دونها، وبأي حالة أحرف أو مسافات. تنضم كلمات المحفظة إلى قائمة النصوص الإنجليزية الواحدة نفسها كبقية الموقع: تُترجم مرة واحدة لكل لغة عبر Sphere Cloud، وتُحفظ وتُشارك، مع بديل إنجليزي لكل سطر، ومن اليمين إلى اليسار للعربية والعبرية والفارسية والأردية — دون نسخ فرنسية/عربية منفصلة، وتبقى Français والعربية داخل قائمة اللغات."
+  devNote:"واجهة 0.11.5 النهائية (17 ديسمبر): الواجهة مُنهاة و0.11.5 متاح عبر Play، مع اختبار الإصلاحات وعملها بسلاسة؛ ولقطات شاشة وتسجيلات S24 الجديدة لـ0.11.5 أصبحت ممكنة الآن ويجب أن تحل محل المقاطع الحالية وأي عروض من لوحات التصميم في صفحة المنتج وصفحة Play. لا تُعرض أي أسعار لـPlus في أي مكان في الموقع حتى تُحدَّد في Play — المجاني 30 صياغة شهريًا، وPlus 300 صياغة شهريًا مع التصنيف وملخصات المشاريع. وتعمل الصياغة بأيٍّ من 72 لغة. ومزوّدا الذكاء الاصطناعي الاحتياطيان غير مُسمَّيين في أي مكان بعد؛ وتسميتهما تنتظر تشغيل أحدهما وتأكيد مكان معالجة البيانات. تباين المحفظة مُعلَّم وغير منشور: مصدر يصف بطاقات المحفظة بأنها شهرية، والنص المستقر يقول خمس بطاقات دون إعادة تعبئة — ويبقي الموقع نص عدم إعادة التعبئة حتى يؤكد المالك أيهما الصحيح. تستخدم روابط الهدايا الحزمة app.scrollrsi.sphere: يحمل زر Play الرمز إلى التطبيق عبر مُحيل التثبيت، ورابط الفتح في التطبيق intent لتلك الحزمة مع صفحة Play بديلًا؛ وصفحة الهدية نفسها لا تتحقق من الرمز أبدًا ولا تطلب من الزوار شيئًا أبدًا. في الإنتاج، تحمل كل صفحة /g/<code> وسوم noindex وnofollow وno-referrer؛ ولا يُسجَّل الرمز أبدًا في التحليلات أو تقارير الأخطاء أو سجلات الخادم؛ وتستخدم معاينات الروابط صورة وعنوانًا عامين واحدين لكل رمز، دون وضع الرمز أبدًا في العنوان أو وسوم og؛ ويجعل /.well-known/assetlinks.json (مع بصمة توقيع Play المنسوخة من Play Console ← سلامة التطبيق) مسار /g/* يفتح Sphere مباشرة عند تثبيته — وحتى يوضع هذا الملف، تفتح روابط الهدايا صفحة الويب هذه بدل Sphere ويظل الرمز المكتوب تحت «لديك رمز؟» يعمل؛ وكل مسار /g/<أي شيء> يعيد صفحة الصديق (200)، لا خطأ 404 أبدًا — فالصفحة نفسها تُظهر حالة الرابط المعطّل. تصل المحفظة في التطبيق 0.11.5، لكن خلفية المحفظة لم تُنشر بعد: الإصلاحات مُثبَّتة وتنجح في 35/35 من اختبارات الخلفية — هدية واحدة لكل حساب تُفرض داخل معاملة الاسترداد نفسها (استردادان في اللحظة نفسها، واحد فقط يمر)، والرموز المكتوبة دون شرطات تُقرأ بصيغة SPHR-XXX-XXX، والبطاقة التي تبلغ 12 شهرًا دون أن تُهدى تُعاد صياغتها بهدوء في الموضع نفسه عند فتح المحفظة (ليست إعادة تعبئة؛ والبطاقة المُهداة لا تُستبدل أبدًا) — لكن الدفع إلى sphere-v2-ladder رُفض، وذلك الدفع هو خطوة نشر Sphere Cloud (وقد دُفع sphere-v2-languages لكي تحمل الخطّان كود الخلفية نفسه). وحتى يتم ذلك النشر، تُظهر بطاقات التطبيق «ليست جاهزة بعد»، لذا يجب ألا يعد الموقع بإهداء يعمل؛ ولم يُؤكَّد بعد أن صفحة Play عامة أيضًا، لذا تُظهر صفحة الصديق افتراضيًا حالة «ليس على Google Play بعد» (playLive = false). وما يزال مطلوبًا من جانب المالك قبل أن تعمل روابط الهدايا بالكامل: صفحة /g/<code> وملف assetlinks.json مع بصمة توقيع Play — وحتى ذلك الحين تفتح روابط الهدايا صفحة الويب هذه ويعمل كتابة الرمز تحت «لديك رمز؟». وتبقى قرارة واحدة مفتوحة قبل الإنتاج (دون تغيير في نصوص الموقع حتى تُتخذ): Plus المجاني عبر حسابات جديدة — لا تُفتح المحفظة إلا بعد 7 أيام من عمر الحساب، أو لا تُسترد بطاقات الهدايا إلا من حسابات عمرها أقل من 30 يومًا، أو قبول المخاطرة الآن. ويقبل حقل الرمز SPHR مع ستة أحرف، بشرطات أو دونها، وبأي حالة أحرف أو مسافات. تنضم كلمات المحفظة إلى قائمة النصوص الإنجليزية الواحدة نفسها كبقية الموقع: تُترجم مرة واحدة لكل لغة عبر Sphere Cloud، وتُحفظ وتُشارك، مع بديل إنجليزي لكل سطر، ومن اليمين إلى اليسار للعربية والعبرية والفارسية والأردية — دون نسخ فرنسية/عربية منفصلة، وتبقى Français والعربية داخل قائمة اللغات. جولة 18 ديسمبر: أصبحت المحفظة الحامل الجلدي المدمج (W1–W6)، وأُعيد بناء صفحة الصديق وفق G1–G6 كصفحة مستقلة تتبع مظهر الزائر (الداكن افتراضيًا)، وتطابق الإعدادات بطاقة 0.11.5 المدمجة من اللقطات الجديدة (دون أرقام استخدام أو أسعار)، ويفتح المتصفح العربي بالعربية من اليمين إلى اليسار مع تذكّر الاختيار اليدوي وأولويته. التسجيلات دون تغيير، بانتظار لقطات S24 الجديدة."
 
 }
 };
 
 var lang = "en";          /* language actually rendered: en | fr | ar */
 var chosenLang = "en";    /* language picked in the menu, incl. fallback ones */
+var LANG_NAMES = {en:"English", fr:"Français", ar:"العربية", es:"Español",
+                  de:"Deutsch", hi:"हिन्दी", ja:"日本語"};
 var capMode = "tap";       /* tap | rec */
 var capPhase = "done";     /* recording | done */
 var capTimer = null;
@@ -2059,6 +2123,8 @@ function applyLang(next){
   $$("[data-menu-lang]").forEach(function(b){
     b.classList.toggle("selected", b.dataset.menuLang === chosenLang);
   });
+  var slv = document.getElementById("setLangValue");
+  if (slv) slv.textContent = LANG_NAMES[chosenLang] || "English";
   $$(".lang-menu-btn").forEach(function(b){ b.setAttribute("aria-label", t("langMenuLabel")); });
   $$("[data-set-toggle]").forEach(function(b){ b.setAttribute("aria-label", t(b.dataset.setToggle)); });
   $$("[data-fallback-close]").forEach(function(b){ b.setAttribute("aria-label", t("closeLabel")); });
@@ -2082,8 +2148,12 @@ function setLangMenu(btn, open){
     b.setAttribute("aria-expanded", on ? "true" : "false");
   });
 }
-function selectLanguage(code, name){
+function selectLanguage(code, name, remember){
   chosenLang = code;
+  /* an explicit pick wins over auto-detection and is remembered */
+  if (remember !== false){
+    try { window.localStorage.setItem("sphere-lang", code); } catch (e) {}
+  }
   setLangMenu(null, false);
   if (code === "en" || code === "fr" || code === "ar"){
     $$("[data-fallback-note]").forEach(function(n){ n.classList.remove("show"); });
@@ -2091,7 +2161,26 @@ function selectLanguage(code, name){
   } else {
     /* English fallback, exactly as 0.11.0 does per line: never blank, never trapped.
        Same globe Languages model on home, Wallet and the friend page. */
-    applyLang("en");
+    /* first visit: follow the browser's language (Arabic opens in Arabic,
+   right-to-left); a remembered manual choice always wins */
+(function initLanguage(){
+  var stored = null;
+  try { stored = window.localStorage.getItem("sphere-lang"); } catch (e) {}
+  if (stored && LANG_NAMES[stored]){
+    selectLanguage(stored, LANG_NAMES[stored], false);
+    return;
+  }
+  var prefs = (navigator.languages && navigator.languages.length)
+    ? navigator.languages : [navigator.language || "en"];
+  for (var i = 0; i < prefs.length; i++){
+    var code = String(prefs[i] || "").toLowerCase().split("-")[0];
+    if (LANG_NAMES[code]){
+      selectLanguage(code, LANG_NAMES[code], false);
+      return;
+    }
+  }
+  applyLang("en");
+})();
     var shown = null;
     $$("[data-fallback-note]").forEach(function(n){
       n.querySelector("[data-fallback-title]").textContent = t("fallbackTitle").replace("{name}", name || code);
@@ -2246,6 +2335,7 @@ $$("[data-join-scroll]").forEach(function(b){
     document.getElementById("joinPanel").scrollIntoView({behavior:"smooth",block:"center"});
   });
 });
+$("#setWallet").addEventListener("click", function(){ showView("wallet"); });
 $("#setOrganise").addEventListener("click", function(){
   document.getElementById("projects").scrollIntoView({behavior:"smooth"});
 });
@@ -2369,6 +2459,10 @@ function makeWalletCard(design, opts){
     if (typeof v === "string") el.textContent = v.replace("{n}", el.dataset.n || n);
   });
   if (opts.code){ var k = c.querySelector(".wc-code"); if (k) k.textContent = opts.code; }
+  if (opts.plain){
+    var nn = c.querySelector('[data-s="card_n"]');
+    if (nn && nn.parentElement) nn.parentElement.remove();
+  }
   if (opts.given){
     var gk = c.querySelector(".wc-code");
     if (gk) gk.classList.add("given");
@@ -2383,7 +2477,9 @@ function makeWalletCard(design, opts){
 }
 function layoutWallet(){
   walletSlots.forEach(function(s, i){
-    var y = walletOpen ? i * 64 - 10 : 182 + i * 42; /* closed cards peek 42dp */
+    /* closed: each pocket shows a 48px strip, last card ~54% visible
+       above the holder front; open: cards lift clear of the pockets */
+    var y = walletOpen ? -176 + i * 46 : i * 48;
     var r = walletOpen ? (i - 2) * 1.6 : 0;
     s.style.transitionDelay = (walletOpen && !reducedMotion) ? ((4 - i) * 40) + "ms" : "0ms";
     s.style.transform = "translateY(" + y + "px) rotate(" + r + "deg)";
@@ -2403,14 +2499,14 @@ function setWalletOpen(v){
   } else { walletOpen = v; layoutWallet(); }
 }
 function buildWalletCards(){
-  var stage = $("#wstage"), wcase = stage.querySelector(".wcase");
+  var stage = $("#wstage"), wcase = stage.querySelector(".wholder-front");
   walletSlots.forEach(function(s){ s.remove(); });
   walletSlots = WDESIGNS.map(function(design, i){
     var b = document.createElement("button");
     b.className = "slot"; b.type = "button"; b.tabIndex = -1;
     b.setAttribute("aria-label", t("card_alt").replace("{n}", i + 1).replace("{design}", t("design_" + design)));
     b.appendChild(makeWalletCard(design, {code: WALLET_CODES[i]}));
-    b.style.zIndex = i + 1;
+    b.style.zIndex = i * 2 + 1; /* pocket lips sit between the cards */
     stage.insertBefore(b, wcase);
     return b;
   });
@@ -2432,10 +2528,35 @@ function buildWalletCards(){
   var given = $("#givenCard"); given.innerHTML = "";
   given.appendChild(makeWalletCard("Lagoon", {code: WALLET_CODES[3], given: t("given_date")}));
   $("#friendCode").textContent = friendCode;
+  buildGiftCard();
   $("#copyTx").textContent = t("g_copy");
   $("#walletCodeErr").textContent = ""; $("#friendCodeErr").textContent = "";
   $("#walletCodeIn").setAttribute("aria-label", t("have_label"));
   $("#friendCodeIn").setAttribute("aria-label", t("have_label"));
+}
+function buildGiftCard(){
+  var gc = $("#giftCard");
+  if (gc){
+    gc.innerHTML = "";
+    gc.appendChild(makeWalletCard("Emerald", {code: friendCode, plain: true}));
+  }
+  renderGiftQr();
+}
+function renderGiftQr(){
+  var box = $("#giftQr");
+  if (!box) return;
+  box.innerHTML = "";
+  var url = "https://sphere.kubeai.info/g/" + friendCode;
+  if (window.QRCode){
+    new window.QRCode(box, {text: url, width: 128, height: 128,
+      colorDark: "#191919", colorLight: "#ffffff",
+      correctLevel: window.QRCode.CorrectLevel.M});
+  } else {
+    box.textContent = url;
+    box.style.fontSize = "11px";
+    box.style.wordBreak = "break-all";
+    box.style.padding = "14px";
+  }
 }
 function pickWalletCard(i){
   var ovCard = $("#ovCard");
@@ -2461,7 +2582,6 @@ function renderFriendState(){
   bad.classList.toggle("hidden", !broken);
   bad.style.display = broken ? "flex" : "";
   $("#ctas").classList.toggle("hidden", friendState === "soon");
-  $("#openAppBtn").classList.toggle("hidden", friendState === "notAndroid");
   $("#notAndroid").classList.toggle("hidden", friendState !== "notAndroid");
   $("#soonBox").classList.toggle("hidden", friendState !== "soon");
   updateGiftLinks();
@@ -2471,6 +2591,8 @@ function showView(name){
   $("#top").hidden = name !== "home";
   $("#walletView").hidden = name !== "wallet";
   $("#friendView").hidden = name !== "friend";
+  $("#siteHeader").hidden = name === "friend";
+  $("#siteFooter").hidden = name === "friend";
   $$("[data-view-btn]").forEach(function(b){
     if (b.dataset.viewBtn === name || (name === "friend" && b.dataset.viewBtn === "wallet"))
       b.setAttribute("aria-current", "page");
@@ -2487,6 +2609,7 @@ function showView(name){
 function showFriend(code){
   friendCode = code;
   $("#friendCode").textContent = code;
+  buildGiftCard();
   friendState = GIFT_CFG.playLive ? "android" : "soon";
   renderFriendState();
   showView("friend");
@@ -2510,14 +2633,6 @@ function wireCodeForm(formId, inputId, errId){
 }
 /* wallet init + wiring */
 $$("[data-wicon]").forEach(function(el){ el.innerHTML = wIcon(el.dataset.wicon); });
-(function(){
-  var h = "";
-  for (var a = 0; a < 360; a += 5){
-    var r = a * Math.PI / 180;
-    h += '<line x1="200" y1="150" x2="' + (200 + 600 * Math.cos(r)) + '" y2="' + (150 + 600 * Math.sin(r)) + '" stroke="rgba(224,184,101,.16)" stroke-width="1"/>';
-  }
-  $("#rays").innerHTML = h;
-})();
 $("#wstage").addEventListener("click", function(e){
   var s = e.target.closest(".slot");
   if (walletOpen && s) pickWalletCard(walletSlots.indexOf(s));
@@ -2551,9 +2666,19 @@ $$("[data-wallet-theme]").forEach(function(b){
   b.addEventListener("click", function(){
     var night = b.dataset.walletTheme === "night";
     $("#walletView").classList.toggle("night", night);
-    $("#friendView").classList.toggle("night", night);
     $$("[data-wallet-theme]").forEach(function(x){
       x.setAttribute("aria-pressed", x.dataset.walletTheme === b.dataset.walletTheme ? "true" : "false");
+    });
+  });
+});
+/* prototype-only override; normal view follows the visitor's system */
+$$("[data-friend-theme]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var fv = $("#friendView");
+    fv.classList.toggle("force-light", b.dataset.friendTheme === "day");
+    fv.classList.toggle("force-dark", b.dataset.friendTheme === "night");
+    $$("[data-friend-theme]").forEach(function(x){
+      x.setAttribute("aria-pressed", x.dataset.friendTheme === b.dataset.friendTheme ? "true" : "false");
     });
   });
 });
@@ -2566,7 +2691,7 @@ $$("[data-friend-state]").forEach(function(b){
 $("#copyCode").addEventListener("click", function(){
   function done(){
     $("#copyTx").textContent = t("g_copied");
-    setTimeout(function(){ $("#copyTx").textContent = t("g_copy"); }, 1800);
+    setTimeout(function(){ $("#copyTx").textContent = t("g_copy"); }, 2000);
   }
   if (navigator.clipboard && navigator.clipboard.writeText){
     navigator.clipboard.writeText(friendCode).then(done, done);
