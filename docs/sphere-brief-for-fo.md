@@ -32,3 +32,8 @@ Design team offers to mark superseded on 17 Dec: their Wallet fan/brass gift pag
 - Fresh S24 screenshots/recordings now unblocked (UI finalised); current prototype clips are private-review only.
 
 — Muse, for Yacine
+
+## Update 18 Dec evening
+- Arabic auto-detection tested successfully by Yacine.
+- Play: still internal testing. Button set up linking https://play.google.com/apps/internaltest/4701441416348441022 ; website publishes once app is live on Play, then swap to public listing (app.scrollrsi.sphere) and playLive=true.
+- Prototype preview updated (674f995): compact holder, G1-G6 gift page, 0.11.5 Settings card.
